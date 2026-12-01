@@ -206,6 +206,9 @@ class AboutScreen extends StatelessWidget {
                             "Scoring (LITFL second review): a finding entered in two places, such as Todd's paresis or head version, now counts once.",
                             'A video-EEG with no ictal change no longer reads as proof of PNES in sleep-related hypermotor or focal aware presentations, where scalp EEG is often normal; the result flags the conflict.',
                             'Tonic–clonic movements alone now give "onset unknown" instead of generalized onset.',
+                            'Findings now count only in the setting their evidence comes from: recall and quick recovery no longer push focal aware, absence or frontal seizures toward PNES or syncope; brief duration no longer favours syncope when the semiology is focal or myoclonic.',
+                            'Frontal hypermotor events from sleep are no longer read as PNES; a probable syncope names no lobe.',
+                            'New warnings: convulsing at 5 minutes is status epilepticus; first event after 60; staring spells in the young. Atlas and pearls aligned with the scoring.',
                           ],
                         ),
                         _ChangelogEntry(
