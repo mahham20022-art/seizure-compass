@@ -33,6 +33,41 @@ class SeizureScoringEngine {
   static const double _temper = 0.8;
   static const double _mix = 0.05;
 
+  /// Lateralizing signs that are the same clinical finding as a checklist
+  /// item. The sign implies the finding, and the finding is counted once
+  /// (its own weight), never twice (LITFL review, Dec 2026).
+  static const Map<String, String> signFinding = {
+    'todd_side': 'todd_paralysis',
+    'figure4_extended': 'figure_of_four',
+    'unilateral_automatisms': 'hand_automatisms',
+    'forced_version': 'head_deviation',
+  };
+
+  /// Every finding key, with the findings implied by lateralizing signs.
+  static Set<String> effectiveFindings(AssessmentInput input) => {
+        ...input.allFindings,
+        for (final k in input.lateralSigns.keys)
+          if (signFinding[k] != null) signFinding[k]!,
+      };
+
+  /// Presentations in which scalp EEG is often normal during a real
+  /// epileptic seizure, so a video-EEG "no ictal change" must not be read as
+  /// proof of PNES: sleep-related hypermotor (frontal) seizures, and focal
+  /// aware seizures without motor features.
+  static String? scalpNegativeException(AssessmentInput input, Set<String> f) {
+    final fromSleep = f.contains('from_sleep');
+    if (fromSleep && (f.contains('hypermotor_activity') || f.contains('bicycling_movements') || f.contains('fencing_posture'))) {
+      return 'Sleep-related hypermotor seizures often show no scalp ictal change, so a negative video-EEG weighs '
+          'much less here. Judge on the stereotyped semiology and, if needed, repeat recording or intracranial EEG.';
+    }
+    const motorKeys = {'tonic_phase', 'clonic_phase', 'hypermotor_activity', 'bicycling_movements', 'myoclonic_jerks'};
+    final motor = f.any(motorKeys.contains) || input.lateralSigns.isNotEmpty;
+    if (input.auraFindings.isNotEmpty && !motor) {
+      return 'Focal aware seizures frequently have no scalp EEG correlate, so a negative video-EEG weighs much less here.';
+    }
+    return null;
+  }
+
   AssessmentResult score(AssessmentInput input) {
     final priors = settingPriors[input.setting]!;
     final logit = <EventCategory, double>{
@@ -41,12 +76,14 @@ class SeizureScoringEngine {
 
     // ---- gather evidence -------------------------------------------------
     final items = <(String, EvidenceWeight)>[];
-    for (final key in input.allFindings) {
+    final findings = effectiveFindings(input);
+    final scalpException = scalpNegativeException(input, findings);
+    for (final key in findings) {
       final w = findingWeights[key];
       if (w != null) items.add((findingLabels[key] ?? key, w));
     }
     for (final sign in lateralizingSigns) {
-      if (input.lateralSigns.containsKey(sign.key)) {
+      if (input.lateralSigns.containsKey(sign.key) && !signFinding.containsKey(sign.key)) {
         items.add((
           sign.label,
           const EvidenceWeight({EventCategory.epileptic: 1.0},
@@ -76,7 +113,11 @@ class SeizureScoringEngine {
 
     for (final option in investigationOptions) {
       final r = input.investigations[option.key] ?? InvestigationResult.notDone;
-      final w = investigationWeights[option.key]?[r];
+      var w = investigationWeights[option.key]?[r];
+      if (option.key == 'video_eeg' && r == InvestigationResult.normal && scalpException != null) {
+        w = EvidenceWeight({EventCategory.pnes: 0.6, EventCategory.epileptic: -0.3}, scalpException,
+            grade: EvidenceGrade.b, source: 'tinuper2016');
+      }
       if (w != null) items.add(('${option.label}: ${option.labelFor(r)}', w));
     }
 
@@ -133,7 +174,7 @@ class SeizureScoringEngine {
       against[c] = against[c]!.toSet().take(6).toList();
     }
 
-    final localization = _scoreLocalization(input);
+    final localization = _scoreLocalization(findings);
     final redFlags = _redFlags(input);
     final calgary = calgaryScore(input);
     final lateralization = _lateralize(input);
@@ -151,7 +192,12 @@ class SeizureScoringEngine {
       redFlags: redFlags,
       calgary: calgary,
       lateralization: lateralization,
-      patternNotes: _patterns(input),
+      patternNotes: [
+        ..._patterns(input),
+        if (scalpException != null && input.investigations['video_eeg'] == InvestigationResult.normal)
+          'Conflict: video-EEG showed no ictal change, but this presentation often has none on scalp EEG. '
+              'The result does not treat the negative recording as proof of PNES.',
+      ],
     );
   }
 
@@ -344,6 +390,13 @@ class SeizureScoringEngine {
       notes.add('Brief arrhythmic jerks after a presyncopal prodrome or lasting seconds is convulsive syncope: '
           'jerks occur in about 90% of video-recorded syncope.');
     }
+    final focalClue = i.auraFindings.isNotEmpty || i.lateralSigns.isNotEmpty ||
+        i.semiologyFindings.any((k) => localizationWeights.containsKey(k) &&
+            !(localizationWeights[k]!.keys.length == 1 && localizationWeights[k]!.containsKey(LocalizationRegion.generalized)));
+    if ((i.has('tonic_phase') || i.has('clonic_phase')) && !focalClue) {
+      notes.add('Bilateral tonic–clonic movements alone do not show where the seizure began: focal-to-bilateral and '
+          'generalized onset look the same. Onset stays unknown until an aura, early focal signs or the EEG decide it.');
+    }
     if (i.has('hypermotor_activity') && i.has('from_sleep')) {
       notes.add('Hypermotor events from sleep: sleep-related hypermotor epilepsy is the main alternative to a '
           'parasomnia or PNES; a home video of a typical event helps most.');
@@ -353,10 +406,10 @@ class SeizureScoringEngine {
 
   // ---- Localization --------------------------------------------------------
 
-  (List<MapEntry<LocalizationRegion, double>>, List<String>) _scoreLocalization(AssessmentInput input) {
+  (List<MapEntry<LocalizationRegion, double>>, List<String>) _scoreLocalization(Set<String> findings) {
     final raw = {for (final r in LocalizationRegion.values) r: 1.0};
     final rationale = <String>[];
-    for (final key in input.allFindings) {
+    for (final key in findings) {
       final w = localizationWeights[key];
       if (w == null) continue;
       w.forEach((r, v) => raw[r] = raw[r]! + v);

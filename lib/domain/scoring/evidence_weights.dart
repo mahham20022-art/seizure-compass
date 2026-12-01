@@ -74,6 +74,9 @@ const Map<String, String> references = {
   'brignole2018':
       'Brignole M, Moya A, de Lange FJ, et al. 2018 ESC Guidelines for the diagnosis and management of syncope. '
           'Eur Heart J 2018;39:1883–948.',
+  'tinuper2016':
+      'Tinuper P, Bisulli F, Cross JH, et al. Definition and diagnostic criteria of sleep-related hypermotor epilepsy. '
+          'Neurology 2016;86:1834–42.',
   'lafrance2013':
       'LaFrance WC Jr, Baker GA, Duncan R, et al. Minimum requirements for the diagnosis of psychogenic nonepileptic '
           'seizures: a staged approach. Epilepsia 2013;54:2005–18.',
@@ -363,8 +366,8 @@ const Map<String, Map<LocalizationRegion, double>> localizationWeights = {
   'bicycling_movements': {LocalizationRegion.frontal: 1.8},
   'ictal_speech_preserved': {LocalizationRegion.temporal: 1.2},
   'ictal_vomiting': {LocalizationRegion.temporal: 1.4, LocalizationRegion.insular: 0.6},
-  'tonic_phase': {LocalizationRegion.generalized: 1.2},
-  'clonic_phase': {LocalizationRegion.generalized: 1.0},
+  // Tonic and clonic phases do not localize: focal-to-bilateral and generalized
+  // tonic–clonic seizures look the same (ILAE 2017/2025: onset unknown).
   'myoclonic_jerks': {LocalizationRegion.generalized: 1.8},
   'atonic_drop': {LocalizationRegion.generalized: 2.0},
 };

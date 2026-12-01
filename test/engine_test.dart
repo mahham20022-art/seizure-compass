@@ -70,4 +70,63 @@ void main() {
     final r = engine.score(i);
     expect(r.probabilities[EventCategory.syncope]!, greaterThan(r.probabilities[EventCategory.pnes]!));
   });
+
+  // ---- LITFL review, Dec 2026: alignment between input, maths and guidance ----
+
+  test("Todd's paresis entered twice counts once", () {
+    final both = AssessmentInput()
+      ..postictalFindings.add('todd_paralysis')
+      ..lateralSigns['todd_side'] = Side.left;
+    final one = AssessmentInput()..postictalFindings.add('todd_paralysis');
+    final sideOnly = AssessmentInput()..lateralSigns['todd_side'] = Side.left;
+    final pBoth = engine.score(both).probabilities[EventCategory.epileptic]!;
+    expect(pBoth, closeTo(engine.score(one).probabilities[EventCategory.epileptic]!, 1e-9));
+    expect(pBoth, closeTo(engine.score(sideOnly).probabilities[EventCategory.epileptic]!, 1e-9));
+    expect(engine.score(both).lateralization.side, Side.right);
+  });
+
+  test('head turning and forced version count once', () {
+    final both = AssessmentInput()
+      ..semiologyFindings.add('head_deviation')
+      ..lateralSigns['forced_version'] = Side.right;
+    final one = AssessmentInput()..semiologyFindings.add('head_deviation');
+    expect(engine.score(both).probabilities[EventCategory.epileptic]!,
+        closeTo(engine.score(one).probabilities[EventCategory.epileptic]!, 1e-9));
+  });
+
+  test('sleep-related hypermotor with negative video-EEG is not called PNES', () {
+    final i = AssessmentInput()
+      ..semiologyFindings.addAll(['from_sleep', 'hypermotor_activity', 'bicycling_movements'])
+      ..duration = SeizureDuration.brief
+      ..investigations['video_eeg'] = InvestigationResult.normal;
+    final r = engine.score(i);
+    expect(r.topCategory, isNot(EventCategory.pnes));
+    expect(r.probabilities[EventCategory.pnes]!, lessThan(0.5));
+    expect(r.patternNotes.any((n) => n.startsWith('Conflict:')), isTrue);
+  });
+
+  test('negative video-EEG still supports PNES when nothing explains a scalp-negative seizure', () {
+    final i = AssessmentInput()
+      ..semiologyFindings.addAll(['asynchronous_limb_movements', 'forced_eye_closure'])
+      ..investigations['video_eeg'] = InvestigationResult.normal;
+    final r = engine.score(i);
+    expect(r.topCategory, EventCategory.pnes);
+    expect(r.patternNotes.any((n) => n.startsWith('Conflict:')), isFalse);
+  });
+
+  test('tonic-clonic movements alone leave onset unknown', () {
+    final i = AssessmentInput()..semiologyFindings.addAll(['tonic_phase', 'clonic_phase']);
+    final r = engine.score(i);
+    expect(r.topLocalization, isNull);
+    expect(r.patternNotes.any((n) => n.contains('do not show where the seizure began')), isTrue);
+  });
+
+  test('tonic-clonic with an aura localizes to the aura, not generalized', () {
+    final i = AssessmentInput()
+      ..auraFindings.add('epigastric_rising')
+      ..semiologyFindings.addAll(['tonic_phase', 'clonic_phase']);
+    final r = engine.score(i);
+    expect(r.topLocalization, LocalizationRegion.temporal);
+    expect(r.patternNotes.any((n) => n.contains('do not show where the seizure began')), isFalse);
+  });
 }

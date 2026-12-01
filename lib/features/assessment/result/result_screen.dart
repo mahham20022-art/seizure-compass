@@ -740,7 +740,7 @@ class _LocalizationCard extends StatelessWidget {
     if (top == null) {
       return const GlassCard(
         child: Text(
-          'No localizing aura or semiology entered. Localization is only meaningful once a focal epileptic mechanism is suspected.',
+          'Onset unknown: nothing entered points to where the event began. Bilateral tonic–clonic movements alone fit both focal-to-bilateral and generalized onset; an aura, early focal signs or the EEG decide it.',
           style: TextStyle(color: AppColors.muted, fontSize: 12.5, height: 1.4),
         ),
       );

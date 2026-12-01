@@ -10,7 +10,7 @@ import '../../core/widgets/glass_card.dart';
 import '../../core/widgets/section_header.dart';
 import '../../domain/scoring/evidence_weights.dart';
 
-const appVersion = '2.0.2';
+const appVersion = '2.1.0';
 const appLastReviewed = '5 November 2026';
 const appContactEmail = 'contact@thetract.org';
 const appErrorReportSubject = 'Seizure Compass error report v$appVersion';
@@ -199,6 +199,15 @@ class AboutScreen extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
+                        _ChangelogEntry(
+                          version: '2.1.0',
+                          date: '1 December 2026',
+                          changes: [
+                            "Scoring (LITFL second review): a finding entered in two places, such as Todd's paresis or head version, now counts once.",
+                            'A video-EEG with no ictal change no longer reads as proof of PNES in sleep-related hypermotor or focal aware presentations, where scalp EEG is often normal; the result flags the conflict.',
+                            'Tonic–clonic movements alone now give "onset unknown" instead of generalized onset.',
+                          ],
+                        ),
                         _ChangelogEntry(
                           version: '2.0.2',
                           date: '17 November 2026',
