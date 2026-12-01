@@ -18,7 +18,6 @@ final exampleCases = <ExampleCase>[
     i.ageYears = 34;
     i.sleepDeprivation = true;
     i.prodromeFindings.add('from_sleep');
-    i.auraFindings.add('deja_vu');
     i.semiologyFindings.addAll(['tonic_phase', 'clonic_phase', 'cyanosis', 'urinary_incontinence']);
     i.tongueBite = TongueBiteLocation.lateral;
     i.duration = SeizureDuration.typical;

@@ -96,7 +96,12 @@ class AssessmentResult {
     required this.lateralization,
     required this.patternNotes,
     required this.setting,
+    this.localizationSuppressed = false,
   });
+
+  /// True when an epileptic seizure is too unlikely for a localization to
+  /// mean anything; the card then says so instead of naming a lobe.
+  final bool localizationSuppressed;
 
   /// Posterior probability per category, summing to 1.0.
   final Map<EventCategory, double> probabilities;
@@ -129,5 +134,7 @@ class AssessmentResult {
   bool get localizationUninformative => localizationRationale.isEmpty;
 
   LocalizationRegion? get topLocalization =>
-      localizationScores.isEmpty || localizationUninformative ? null : localizationScores.first.key;
+      localizationScores.isEmpty || localizationUninformative || localizationSuppressed
+          ? null
+          : localizationScores.first.key;
 }

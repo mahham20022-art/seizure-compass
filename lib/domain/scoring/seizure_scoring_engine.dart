@@ -33,6 +33,10 @@ class SeizureScoringEngine {
   static const double _temper = 0.8;
   static const double _mix = 0.05;
 
+  /// Below this epileptic probability the localization card names no lobe:
+  /// localizing a probable syncope would contradict the differential.
+  static const double localizationFloor = 0.3;
+
   /// Lateralizing signs that are the same clinical finding as a checklist
   /// item. The sign implies the finding, and the finding is counted once
   /// (its own weight), never twice (LITFL review, Dec 2026).
@@ -68,6 +72,106 @@ class SeizureScoringEngine {
     return null;
   }
 
+  // ---- Context ---------------------------------------------------------------
+  //
+  // Some findings mean different things in different presentations. Each
+  // weight in evidence_weights.dart states the context it was derived in;
+  // these rules apply it only there, and every adjusted weight carries its
+  // own rationale so the result screen shows why (LITFL review, Dec 2026).
+
+  static const _convulsiveKeys = {'tonic_phase', 'clonic_phase', 'cyanosis', 'stertorous_breathing'};
+  static const _bilateralMotorKeys = {
+    'tonic_phase', 'clonic_phase', 'hypermotor_activity', 'bicycling_movements', 'asynchronous_limb_movements',
+    'side_to_side_head_shaking', 'pelvic_thrusting', 'opisthotonus',
+  };
+  static const _focalKeys = {
+    'automatisms', 'lip_smacking', 'hand_automatisms', 'behavioral_arrest', 'head_deviation', 'eye_deviation',
+    'speech_arrest', 'gelastic_laughter', 'dacrystic_crying', 'fencing_posture', 'figure_of_four',
+    'ictal_speech_preserved', 'ictal_vomiting',
+  };
+  static const _presyncopeKeys = {
+    'prolonged_standing', 'presyncope_lightheaded', 'presyncope_sweating', 'situational_trigger', 'pallor',
+  };
+
+  static bool isSheContext(Set<String> f) =>
+      f.contains('from_sleep') &&
+      (f.contains('hypermotor_activity') || f.contains('bicycling_movements') || f.contains('fencing_posture'));
+
+  /// Aura, focal semiology or a lateralizing sign: something that points to a
+  /// focal epileptic mechanism rather than a global one.
+  static bool hasFocalClue(AssessmentInput input, Set<String> f) =>
+      input.auraFindings.isNotEmpty ||
+      input.lateralSigns.isNotEmpty ||
+      f.any(_focalKeys.contains) ||
+      isSheContext(f);
+
+  static EvidenceWeight adjust(String key, EvidenceWeight w, AssessmentInput input, Set<String> f) {
+    final convulsive = f.any(_convulsiveKeys.contains);
+    final bilateralMotor = f.any(_bilateralMotorKeys.contains);
+    final she = isSheContext(f);
+    final focal = hasFocalClue(input, f);
+    final presyncope = f.any(_presyncopeKeys.contains);
+    EvidenceWeight to(Map<EventCategory, double> m, String why) =>
+        EvidenceWeight(m, why, grade: w.grade, source: w.source, group: w.group);
+    const e = EventCategory.epileptic, p = EventCategory.pnes, s = EventCategory.syncope;
+
+    switch (key) {
+      case 'ictal_recall':
+        if (!bilateralMotor || she) {
+          return to({}, 'Recall of the event is expected in focal aware, myoclonic and many frontal seizures; '
+              'it favours PNES only after bilateral convulsive movements.');
+        }
+      case 'immediate_recovery':
+        if (!convulsive) {
+          return focal
+              ? to({}, 'Quick recovery is usual after absence, focal aware and frontal seizures; it argues only '
+                  'against a convulsive seizure.')
+              : to({s: 0.5, p: 0.3}, 'Quick recovery without a convulsion slightly favours syncope or PNES.');
+        }
+      case 'myoclonic_jerks':
+        if (!presyncope && (f.contains('ictal_recall') || input.sleepDeprivation == true)) {
+          return to({e: 1.2}, 'Jerks with preserved awareness or after sleep loss, without a presyncopal prodrome, '
+              'are epileptic myoclonus (for example juvenile myoclonic epilepsy). Syncopal jerks come with loss of '
+              'consciousness after a prodrome.');
+        }
+      case 'asynchronous_limb_movements':
+      case 'side_to_side_head_shaking':
+      case 'pelvic_thrusting':
+        if (she) {
+          return to({p: 0.3}, 'Arising from sleep with hypermotor features, this movement is typical of frontal '
+              'seizures and weighs little toward PNES.');
+        }
+      case 'hypermotor_activity':
+        if (she) {
+          return to({e: 1.0, p: 0.2}, 'Hypermotor activity arising from sleep is the core of sleep-related '
+              'hypermotor epilepsy.');
+        }
+      case 'bicycling_movements':
+        if (she) {
+          return to({e: 0.8, p: 0.2}, 'Bicycling arising from sleep fits a frontal hypermotor seizure.');
+        }
+    }
+    return w;
+  }
+
+  static EvidenceWeight adjustDuration(SeizureDuration d, EvidenceWeight w, AssessmentInput input, Set<String> f) {
+    const e = EventCategory.epileptic, p = EventCategory.pnes, o = EventCategory.otherMimic;
+    final bilateralMotor = f.any(_bilateralMotorKeys.contains);
+    if (d == SeizureDuration.brief && hasFocalClue(input, f)) {
+      return EvidenceWeight({e: 0.3},
+          'Under 30 seconds is typical of absence, focal aware and frontal seizures as well as syncope; with focal '
+          'features it does not favour syncope.',
+          grade: w.grade, source: w.source);
+    }
+    if (d == SeizureDuration.prolonged && !bilateralMotor) {
+      return EvidenceWeight({o: 0.6, p: 0.4, e: -0.2},
+          'A non-convulsive event lasting minutes fits migraine aura, TIA, a confusional state or PNES; the link '
+          'between long duration and PNES was shown for convulsive events.',
+          grade: w.grade, source: w.source);
+    }
+    return w;
+  }
+
   AssessmentResult score(AssessmentInput input) {
     final priors = settingPriors[input.setting]!;
     final logit = <EventCategory, double>{
@@ -80,7 +184,7 @@ class SeizureScoringEngine {
     final scalpException = scalpNegativeException(input, findings);
     for (final key in findings) {
       final w = findingWeights[key];
-      if (w != null) items.add((findingLabels[key] ?? key, w));
+      if (w != null) items.add((findingLabels[key] ?? key, adjust(key, w, input, findings)));
     }
     for (final sign in lateralizingSigns) {
       if (input.lateralSigns.containsKey(sign.key) && !signFinding.containsKey(sign.key)) {
@@ -96,7 +200,8 @@ class SeizureScoringEngine {
       items.add(('${input.tongueBite.label} tongue bite', tongueBiteWeights[input.tongueBite]!));
     }
     if (input.duration != null) {
-      items.add(('Duration ${input.duration!.label}', durationWeights[input.duration]!));
+      items.add(('Duration ${input.duration!.label}',
+          adjustDuration(input.duration!, durationWeights[input.duration]!, input, findings)));
     }
     void demo(String key, String label, bool? v) {
       if (v == true) items.add((label, demographicWeights[key]!));
@@ -174,7 +279,7 @@ class SeizureScoringEngine {
       against[c] = against[c]!.toSet().take(6).toList();
     }
 
-    final localization = _scoreLocalization(findings);
+    final localization = _scoreLocalization(input, findings);
     final redFlags = _redFlags(input);
     final calgary = calgaryScore(input);
     final lateralization = _lateralize(input);
@@ -192,6 +297,7 @@ class SeizureScoringEngine {
       redFlags: redFlags,
       calgary: calgary,
       lateralization: lateralization,
+      localizationSuppressed: probabilities[EventCategory.epileptic]! < localizationFloor,
       patternNotes: [
         ..._patterns(input),
         if (scalpException != null && input.investigations['video_eeg'] == InvestigationResult.normal)
@@ -397,6 +503,20 @@ class SeizureScoringEngine {
       notes.add('Bilateral tonic–clonic movements alone do not show where the seizure began: focal-to-bilateral and '
           'generalized onset look the same. Onset stays unknown until an aura, early focal signs or the EEG decide it.');
     }
+    if (i.duration == SeizureDuration.prolonged && (i.has('tonic_phase') || i.has('clonic_phase'))) {
+      notes.add('Convulsing for 5 minutes or more is status epilepticus until proven otherwise: give a benzodiazepine '
+          'without waiting for the diagnosis. Duration alone never establishes PNES.');
+    }
+    final age = i.ageYears;
+    if (age != null && age >= 60) {
+      notes.add('First event after 60: arrhythmia, TIA and acute symptomatic seizures (stroke, metabolic, drugs) '
+          'are more common, and new-onset epilepsy is often vascular. Age does not change the numbers above.');
+    }
+    if (age != null && age < 20 && i.has('behavioral_arrest') && i.duration == SeizureDuration.brief &&
+        !i.has('tonic_phase') && !i.has('clonic_phase')) {
+      notes.add('Brief staring spells in a child or adolescent: consider absence seizures; hyperventilation during '
+          'the EEG often provokes them.');
+    }
     if (i.has('hypermotor_activity') && i.has('from_sleep')) {
       notes.add('Hypermotor events from sleep: sleep-related hypermotor epilepsy is the main alternative to a '
           'parasomnia or PNES; a home video of a typical event helps most.');
@@ -406,9 +526,21 @@ class SeizureScoringEngine {
 
   // ---- Localization --------------------------------------------------------
 
-  (List<MapEntry<LocalizationRegion, double>>, List<String>) _scoreLocalization(Set<String> findings) {
+  (List<MapEntry<LocalizationRegion, double>>, List<String>) _scoreLocalization(
+      AssessmentInput input, Set<String> findings) {
     final raw = {for (final r in LocalizationRegion.values) r: 1.0};
     final rationale = <String>[];
+    // Brief arrest with instant recovery and no aura or automatisms is the
+    // absence pattern, not a temporal one.
+    final absence = findings.contains('behavioral_arrest') &&
+        input.duration == SeizureDuration.brief &&
+        findings.contains('immediate_recovery') &&
+        input.auraFindings.isEmpty &&
+        !findings.any(const {'automatisms', 'lip_smacking', 'hand_automatisms', 'confusion'}.contains);
+    if (absence) {
+      raw[LocalizationRegion.generalized] = raw[LocalizationRegion.generalized]! + 3.0;
+      rationale.add('Brief arrest with instant recovery (absence pattern)');
+    }
     for (final key in findings) {
       final w = localizationWeights[key];
       if (w == null) continue;

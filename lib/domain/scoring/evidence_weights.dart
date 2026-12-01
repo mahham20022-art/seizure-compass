@@ -359,7 +359,6 @@ const Map<String, Map<LocalizationRegion, double>> localizationWeights = {
   'hand_automatisms': {LocalizationRegion.temporal: 1.8},
   'head_deviation': {LocalizationRegion.frontal: 1.6},
   'eye_deviation': {LocalizationRegion.frontal: 1.2, LocalizationRegion.occipital: 0.8},
-  'from_sleep': {LocalizationRegion.frontal: 1.0},
   'hypermotor_activity': {LocalizationRegion.frontal: 2.0, LocalizationRegion.insular: 0.9},
   'figure_of_four': {LocalizationRegion.frontal: 1.6, LocalizationRegion.temporal: 0.8},
   'fencing_posture': {LocalizationRegion.frontal: 2.4},

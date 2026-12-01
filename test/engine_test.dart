@@ -129,4 +129,78 @@ void main() {
     expect(r.topLocalization, LocalizationRegion.temporal);
     expect(r.patternNotes.any((n) => n.contains('do not show where the seizure began')), isFalse);
   });
+
+  // ---- Expert audit, Dec 2026: findings weighted only in their own context ----
+
+  test('frontal hypermotor seizure from sleep is not read as PNES', () {
+    final i = AssessmentInput()
+      ..prodromeFindings.add('from_sleep')
+      ..semiologyFindings.addAll(['hypermotor_activity', 'bicycling_movements', 'pelvic_thrusting', 'asynchronous_limb_movements'])
+      ..postictalFindings.add('immediate_recovery')
+      ..duration = SeizureDuration.brief;
+    final r = engine.score(i);
+    expect(r.topCategory, EventCategory.epileptic);
+    expect(r.topLocalization, LocalizationRegion.frontal);
+  });
+
+  test('focal aware seizure: recall and quick recovery do not turn it into PNES or syncope', () {
+    final i = AssessmentInput()
+      ..auraFindings.addAll(['epigastric_rising', 'fear'])
+      ..postictalFindings.addAll(['ictal_recall', 'immediate_recovery'])
+      ..duration = SeizureDuration.brief;
+    final r = engine.score(i);
+    expect(r.topCategory, EventCategory.epileptic);
+    expect(r.topLocalization, LocalizationRegion.temporal);
+  });
+
+  test('ictal recall after bilateral convulsive movements still favours PNES', () {
+    final recalled = AssessmentInput()
+      ..semiologyFindings.addAll(['asynchronous_limb_movements', 'clonic_phase'])
+      ..postictalFindings.add('ictal_recall');
+    final without = AssessmentInput()..semiologyFindings.addAll(['asynchronous_limb_movements', 'clonic_phase']);
+    expect(engine.score(recalled).probabilities[EventCategory.pnes]!,
+        greaterThan(engine.score(without).probabilities[EventCategory.pnes]!));
+  });
+
+  test('absence pattern localizes generalized, not temporal or syncope', () {
+    final i = AssessmentInput()
+      ..ageYears = 9
+      ..semiologyFindings.add('behavioral_arrest')
+      ..postictalFindings.addAll(['memory_loss', 'immediate_recovery'])
+      ..duration = SeizureDuration.brief;
+    final r = engine.score(i);
+    expect(r.topCategory, EventCategory.epileptic);
+    expect(r.topLocalization, LocalizationRegion.generalized);
+    expect(r.patternNotes.any((n) => n.contains('absence')), isTrue);
+  });
+
+  test('myoclonic jerks with preserved awareness after sleep loss are not syncope', () {
+    final i = AssessmentInput()
+      ..sleepDeprivation = true
+      ..semiologyFindings.add('myoclonic_jerks')
+      ..postictalFindings.addAll(['ictal_recall', 'immediate_recovery'])
+      ..duration = SeizureDuration.brief;
+    expect(engine.score(i).topCategory, EventCategory.epileptic);
+  });
+
+  test('prolonged non-convulsive visual and sensory aura is not called PNES', () {
+    final i = AssessmentInput()
+      ..auraFindings.addAll(['visual', 'somatosensory'])
+      ..postictalFindings.add('ictal_recall')
+      ..duration = SeizureDuration.prolonged;
+    expect(engine.score(i).topCategory, isNot(EventCategory.pnes));
+  });
+
+  test('probable syncope names no lobe', () {
+    final r = engine.score(ex('convulsive-syncope').build());
+    expect(r.localizationSuppressed, isTrue);
+    expect(r.topLocalization, isNull);
+  });
+
+  test('prolonged convulsion carries the status epilepticus warning', () {
+    final i = AssessmentInput()
+      ..semiologyFindings.addAll(['tonic_phase', 'clonic_phase'])
+      ..duration = SeizureDuration.prolonged;
+    expect(engine.score(i).patternNotes.any((n) => n.contains('status epilepticus')), isTrue);
+  });
 }

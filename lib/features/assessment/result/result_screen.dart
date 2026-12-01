@@ -737,6 +737,16 @@ class _LocalizationCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final top = result.topLocalization;
+    if (result.localizationSuppressed && !result.localizationUninformative) {
+      return GlassCard(
+        child: Text(
+          'Not shown: an epileptic seizure is currently estimated at '
+          '${(result.probabilities[EventCategory.epileptic]! * 100).round()}%, too low for a localization to mean '
+          'anything. Revisit it if the picture changes.',
+          style: const TextStyle(color: AppColors.muted, fontSize: 12.5, height: 1.4),
+        ),
+      );
+    }
     if (top == null) {
       return const GlassCard(
         child: Text(
