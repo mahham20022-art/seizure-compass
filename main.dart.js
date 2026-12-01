@@ -11955,8 +11955,8 @@ break
 case 5:s=l.a
 s===$&&A.a()
 s=A.bx(A.Bb(s+240),40)
-r=A.bx(A.a4Q(l,B.qT,B.To),24)
-q=A.bx(A.a4Q(l,B.qT,B.Tp),32)
+r=A.bx(A.a4Q(l,B.qT,B.Tn),24)
+q=A.bx(A.a4Q(l,B.qT,B.To),32)
 p=A.bx(l.a+15,8)
 o=A.bx(l.a+15,12)
 l.d===$&&A.a()
@@ -23163,7 +23163,7 @@ if(a.as!==q)return q?-1:1
 return 0},
 aPP(a,b){var s=A.a1(b).i("aa<1,dP>")
 s=A.T(new A.aa(b,new A.a5M(),s),s.i("ay.E"))
-return A.aP3(!0,s,a,B.SQ,!0,B.IX,null)},
+return A.aP3(!0,s,a,B.SP,!0,B.IX,null)},
 aAq(a){var s
 try{a.dS()}catch(s){a.PX()}a.w=B.adM
 try{a.bo(A.aYN())}catch(s){}},
@@ -23820,7 +23820,7 @@ _.as=!0
 _.at=!1
 _.$ti=d},
 Na(a,b){var s
-if(a.j(0,b))return new A.Ky(B.SN)
+if(a.j(0,b))return new A.Ky(B.SM)
 s=A.b([],t.fJ)
 A.cp()
 a.l2(new A.a8E(b,A.at(t.u),s))
@@ -29075,7 +29075,7 @@ a8_(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 aAD(a){var s=Math.pow(Math.abs(a),0.42)
 return A.qj(a)*400*s/(s+27.13)},
-aAE(a){var s=A.aAW(a,B.Tn),r=A.aAD(s[0]),q=A.aAD(s[1]),p=A.aAD(s[2])
+aAE(a){var s=A.aAW(a,B.Tm),r=A.aAD(s[0]),q=A.aAD(s[1]),p=A.aAD(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 aQy(a,b){var s,r,q,p,o,n=B.j.bG(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -30123,7 +30123,7 @@ wA(){var s=this.as
 s===$&&A.a()
 return s},
 wB(a,b,c,d){var s,r,q,p
-if(a<0||b<0)return B.SI
+if(a<0||b<0)return B.SH
 s=this.a
 s===$&&A.a()
 s=s.a
@@ -33811,7 +33811,7 @@ j(a,b){if(b==null)return!1
 if(!(b instanceof A.pt))return!1
 return b.d===this.d&&b.b==this.b&&A.hj(b.c,this.c)},
 gA(a){var s=this,r=s.c
-return A.I(s.d,s.a,s.b,A.bs(r==null?B.SL:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.I(s.d,s.a,s.b,A.bs(r==null?B.SK:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 $ii7:1}
 A.kZ.prototype={
 a6Y(a,b,c,d){var s=this,r=A.aOG(a,s,"BackendImage",new A.a62(),new A.a63(),t.ay,t.u2)
@@ -36002,7 +36002,7 @@ abA(){var s=this,r=s.r
 if(r==null){r=s.r=new A.JW(s.c)
 r.d=new A.a6q(s)}return r},
 KQ(a){var s,r,q,p,o,n,m=this
-if(B.c.q(B.TF,a.type)){s=m.abA()
+if(B.c.q(B.TE,a.type)){s=m.abA()
 s.toString
 r=m.c.$0()
 q=r.b
@@ -36015,7 +36015,7 @@ if(m.f!==B.qk){m.f=B.qk
 m.Sk()}}return m.d.a.a2j(a)},
 Sk(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-a2i(a){if(B.c.q(B.Su,a))return this.f===B.iT
+a2i(a){if(B.c.q(B.St,a))return this.f===B.iT
 return!1}}
 A.a6r.prototype={
 $0(){return new A.i2(Date.now(),0,!1)},
@@ -43138,7 +43138,7 @@ if(o>0)return s
 return null}}
 A.anl.prototype={
 F(a,b){this.Pk(b,0,b.length,!1)},
-br(){this.Pk(B.SA,0,0,!0)}}
+br(){this.Pk(B.Sz,0,0,!0)}}
 A.axj.prototype={
 Pk(a,b,c,d){var s=this.b.Yf(a,b,c,d)
 if(s!=null)this.a.kq(s,0,s.length,d)
@@ -46577,7 +46577,7 @@ r=A.no(B.Yo,B.h,r==null?1:r)
 r.toString
 q=p.ah(q.gp())
 if(q==null)q=1
-return A.aBG(A.aGP(null,B.r,new A.uS(q,B.RV,new A.cx(B.E9,this.e)),s,1,B.a3H),r)}}
+return A.aBG(A.aGP(null,B.r,new A.uS(q,B.RW,new A.cx(B.E9,this.e)),s,1,B.a3H),r)}}
 A.IK.prototype={
 l(){var s=this,r=s.b5$
 if(r!=null)r.G(s.geK())
@@ -49740,7 +49740,7 @@ r=n.x
 n=n.cx
 q=p.gag9()
 p.a.toString
-return new A.EB(o,m,r,new A.arY(),o,o,o,o,o,o,B.WH,o,o,o,B.SE,p.gagg(),n,o,B.a8_,s,o,q,o,o,B.m8,!1,!1,o,o,o,new A.pO(p,t.bT))},
+return new A.EB(o,m,r,new A.arY(),o,o,o,o,o,o,B.WH,o,o,o,B.SD,p.gagg(),n,o,B.a8_,s,o,q,o,o,B.m8,!1,!1,o,o,o,new A.pO(p,t.bT))},
 D(a){var s,r=this.a8o(a)
 this.a.toString
 s=this.d
@@ -56033,7 +56033,7 @@ r.f=s.d},
 $S:0}
 A.NF.prototype={
 D(a){var s=this.c.R(0,new A.f(0,40.95))
-return A.aGP(A.tU(null,B.Ib,!0),B.P,new A.uS(1,B.T_,new A.cx(B.E8,B.u)),s,1.25,B.a3I)}}
+return A.aGP(A.tU(null,B.Ib,!0),B.P,new A.uS(1,B.SZ,new A.cx(B.E8,B.u)),s,1.25,B.a3I)}}
 A.qi.prototype={
 H(){return"MaterialType."+this.b}}
 A.B7.prototype={
@@ -62185,7 +62185,7 @@ gST(){var s=this.f
 return s==null?this.f=this.a.c.Xe():s},
 gK7(){var s,r,q,p=this,o=p.giE(),n=p.r
 if(n!=null&&o.j(0,p.w))return n
-if(!isFinite(o.a)||!isFinite(o.b))s=B.SP
+if(!isFinite(o.a)||!isFinite(o.b))s=B.SO
 else if(o.j(0,B.h))s=p.gST()
 else{r=p.gST()
 q=A.a1(r).i("aa<1,nh>")
@@ -62607,7 +62607,7 @@ p=e==null?h.gnT():e
 o=h.r
 o=o==null?g:o*a2+a1
 n=h.w
-n=n==null?g:B.TI[B.j.d4(n.goL(),0,8)]
+n=n==null?g:B.TH[B.j.d4(n.goL(),0,8)]
 m=h.y
 m=m==null?g:m*a6+a5
 l=h.z
@@ -72309,7 +72309,7 @@ break
 case 1:return A.P(q,r)}})
 return A.Q($async$Fy,r)},
 abi(a,b){var s,r,q,p
-if(a===b)return B.SJ
+if(a===b)return B.SI
 s=A.b([],t.QP)
 if(a==null)s.push(b)
 else{r=B.c.jd(B.fU,a)
@@ -74253,7 +74253,7 @@ A.lF.prototype={}
 A.OD.prototype={
 lK(a,b){var s,r,q,p,o,n=$.Z.a9$.d.c
 if(n==null||n.e==null)return!1
-for(s=t.c,r=0;r<2;++r){q=B.Sv[r]
+for(s=t.c,r=0;r<2;++r){q=B.Su[r]
 p=n.e
 p.toString
 o=A.azT(p,q,s)
@@ -74365,7 +74365,7 @@ this.eL()}}
 A.of.prototype={
 k(a){return"Entry#"+A.by(this)+"("+this.d.k(0)+")"}}
 A.yd.prototype={
-ac(){return new A.EI(A.at(t.me),B.SD,null,null)},
+ac(){return new A.EI(A.at(t.me),B.SC,null,null)},
 awq(a,b){return this.w.$2(a,b)},
 atg(a,b){return this.x.$2(a,b)}}
 A.EI.prototype={
@@ -77007,7 +77007,7 @@ h.Hs()
 r=h.gac7()
 q=q.vn
 h.e!==$&&A.aX()
-h.e=new A.PX(f,new A.bV(B.Vl,l),new A.qd(),p,B.cM,0,k,h.gael(),h.gaen(),r,B.cM,0,j,h.gaef(),h.gaeh(),r,i,B.SO,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.L8(),new A.L8())
+h.e=new A.PX(f,new A.bV(B.Vl,l),new A.qd(),p,B.cM,0,k,h.gael(),h.gaen(),r,B.cM,0,j,h.gaef(),h.gaeh(),r,i,B.SN,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.L8(),new A.L8())
 return h},
 xY(a,b){var s,r,q,p=this,o=p.a.c,n=o.a.a.length
 if(n<a.b||n<a.a)return
@@ -80536,7 +80536,7 @@ j(a,b){var s=this
 if(b==null)return!1
 if(J.M(b)!==A.w(s))return!1
 return b instanceof A.bR&&b.a===s.a&&b.b==s.b&&b.d===s.d&&A.c5(null,null)},
-gA(a){return A.I(this.a,this.b,null,this.d,A.bs(B.SM),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+gA(a){return A.I(this.a,this.b,null,this.d,A.bs(B.SL),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 k(a){return"IconData(U+"+B.e.rp(B.j.lY(this.a,16).toUpperCase(),5,"0")+")"}}
 A.pW.prototype={
 cp(a){return!this.w.j(0,a.w)},
@@ -81675,7 +81675,7 @@ a=a8?a2:a4.fx
 if(a==null)a=a3.b.f.z
 a4=a8?a2:a4.fy
 if(a4==null)a4=a3.b.f.Q
-a0=new A.Bd(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.u6(a2),B.SH,d===!0,c,b,a,a4,A.aRj(a3))
+a0=new A.Bd(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.u6(a2),B.SG,d===!0,c,b,a,a4,A.aRj(a3))
 if(!a0.j(0,a1.e))a1.aa(new A.asf(a1,a0))},
 Af(){if(this.d==null)this.qg()},
 IO(){this.qg()},
@@ -82077,7 +82077,7 @@ r.O(0,s.a0x(null,l))
 l.a.toString
 q=r.a
 p=0
-for(;!1;++p){o=B.SF[p]
+for(;!1;++p){o=B.SE[p]
 n=l.c
 n.toString
 m=new A.hP(o.Iy(n),null,!0,B.od,B.cS,new A.t7(new ($.a18())(B.cS)),B.cS)
@@ -82436,7 +82436,7 @@ D(a){var s,r,q=this,p=null,o=q.gadV(),n=A.n1(a),m=q.bH$,l=q.d
 l===$&&A.a()
 s=q.a.ay
 if(l.gN()==null){r=q.gO5()
-r=J.k_(r.slice(0),A.a1(r).c)}else r=B.SG
+r=J.k_(r.slice(0),A.a1(r).c)}else r=B.SF
 return new A.pS(p,new A.d2(new A.acS(q,a),A.B_(B.cz,new A.JR(!1,A.aAv(A.jT(!0,p,A.Rk(m,new A.v3(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),o,q.gagG(),p,p,o),p,t.w3),p)}}
 A.acR.prototype={
 $1(a){var s,r=this.a
@@ -88101,7 +88101,7 @@ r.z1()
 return s.bc()},
 l(){var s,r,q,p,o=this
 for(s=o.b,r=s.length,q=o.gFB(),p=0;p<s.length;s.length===r||(0,A.t)(s),++p)s[p].G(q)
-o.b=B.SC
+o.b=B.SB
 o.y=!1
 o.dq()},
 eu(a,b){return a.mM(b)},
@@ -93543,7 +93543,7 @@ A.JQ.prototype={
 D(a){var s,r=null,q=A.tr(r,r,B.abw),p=t.p,o=A.b([B.aeV],p)
 for(s=B.mv.geR(),s=s.ga1(s);s.u();)o.push(new A.xi(s.gM(),!1,r))
 o.push(B.aeU)
-return new A.hW(A.nJ(q,B.z,A.h5(!0,A.dM(new A.cW(B.eh,A.lq(A.b([B.GG,B.as,B.GC,B.ce,B.GB,B.aM,B.a0Z,B.bm,B.Ni,B.aM,B.a0S,B.bm,B.No,B.aM,B.a0I,B.bm,B.Nq,B.aM,B.a0H,B.bm,B.Nk,B.aM,B.a0G,B.bm,B.Nh,B.aM,B.a0W,B.bm,B.Nj,B.aM,B.a1_,B.bm,A.cD(r,A.b9(o,B.p,B.l,B.n),!1,r,r,B.K),B.aM,B.a0T,B.bm,B.Np,B.aM,B.a0L,B.bm,B.pz,B.aM,B.a0Q,B.bm,B.Nl,B.bn],p),B.fG,r,!1),r),r,r),B.a2,!0),r),r)}}
+return new A.hW(A.nJ(q,B.z,A.h5(!0,A.dM(new A.cW(B.eh,A.lq(A.b([B.GG,B.as,B.GC,B.ce,B.GB,B.aM,B.a0Z,B.bm,B.Ni,B.aM,B.a0S,B.bm,B.Np,B.aM,B.a0I,B.bm,B.Nq,B.aM,B.a0H,B.bm,B.Nk,B.aM,B.a0G,B.bm,B.Nh,B.aM,B.a0W,B.bm,B.Nj,B.aM,B.a1_,B.bm,A.cD(r,A.b9(o,B.p,B.l,B.n),!1,r,r,B.K),B.aM,B.a0T,B.bm,B.No,B.aM,B.a0L,B.bm,B.pz,B.aM,B.a0Q,B.bm,B.Nl,B.bn],p),B.fG,r,!1),r),r,r),B.a2,!0),r),r)}}
 A.Pm.prototype={
 u_(a){return this.ahD(a)},
 ahD(a){var s=0,r=A.R(t.H),q,p=2,o=[],n,m,l,k
@@ -93991,7 +93991,7 @@ D(a){var s,r,q,p,o,n,m=null,l=A.OG(a,t.xJ),k=l.b,j=A.cD(m,new A.l8(B.qX,k.ax,new
 for(s=0;s<3;++s){r=B.Rf[s]
 h.push(new A.pA(A.aHP(r),k.ay===r,new A.ajT(l,r),m))}h=A.oa(B.c7,h,10,10)
 q=A.b([],i)
-for(s=0;s<3;++s){p=B.Tq[s]
+for(s=0;s<3;++s){p=B.Tp[s]
 q.push(new A.pA(A.aH5(p),k.ch===p,new A.ajU(l,k,p),m))}h=A.cD(m,A.b9(A.b([B.Gt,h,B.bn,B.Gn,A.oa(B.c7,q,10,10)],i),B.p,B.l,B.n),!1,m,m,B.K)
 q=A.b([B.Gs],i)
 for(o=k.CW,s=0;s<8;++s){n=B.j2[s]
@@ -94151,7 +94151,7 @@ A.UO.prototype={
 D(a){var s=null,r=A.bE(16),q=A.en(B.dI,1),p=t.p
 return A.c_(s,A.bU(A.b([B.Ol,B.e6,A.cT(A.b9(A.b([B.aas,B.ce,B.ab8],p),B.p,B.l,B.n))],p),B.p,B.l,B.n,0),B.r,s,s,new A.br(B.cx,s,q,r,s,s,B.S),s,s,s,B.fF,s,s,s)}}
 A.a_l.prototype={
-D(a){return B.In}}
+D(a){return B.Im}}
 A.zF.prototype={
 ac(){return new A.U6(null,null)}}
 A.U6.prototype={
@@ -94258,7 +94258,7 @@ o=p.d=new A.DM(r,B.ca,3,s,s,q)}return o},
 l(){this.gUD().l()
 this.a6v()},
 D(a){var s=null,r=A.b([new A.r8(s)],t.p),q=this.gUD()
-return new A.hW(A.nJ(A.tr(r,new A.DJ(B.Tu,q,!0,B.a6,B.a1,B.aq,s),B.aaM),B.z,A.h5(!0,A.dM(new A.cW(B.kx,new A.DL(q,B.R1,s),s),s,s),B.a2,!0),s),s)}}
+return new A.hW(A.nJ(A.tr(r,new A.DJ(B.Tt,q,!0,B.a6,B.a1,B.aq,s),B.aaM),B.z,A.h5(!0,A.dM(new A.cW(B.kx,new A.DL(q,B.R1,s),s),s,s),B.a2,!0),s),s)}}
 A.EN.prototype={
 ac(){return new A.Sg()}}
 A.Sg.prototype={
@@ -94470,7 +94470,7 @@ s.n$=$.aj()
 s.P$=0
 this.az()},
 D(a){var s,r,q,p=this,o=null,n=B.e.i1(p.f).toLowerCase(),m=n.length===0
-if(m)s=B.SB
+if(m)s=B.SA
 else{r=p.d
 q=A.a1(r).i("as<1>")
 s=A.T(new A.as(r,new A.avk(n),q),q.i("u.E"))}r=A.tr(o,o,B.aaP)
@@ -98027,7 +98027,7 @@ B.G9=new A.alz()
 B.aj=new A.alC()
 B.em=new A.alE()
 B.f7=new A.wl(0,0,0,0)
-B.SH=s([],A.ac("x<a4p>"))
+B.SG=s([],A.ac("x<a4p>"))
 B.afm=new A.alJ()
 B.bk={}
 B.jc=new A.bl(B.bk,[],t.li)
@@ -98255,13 +98255,13 @@ B.NI=new A.bR(62162,"MaterialIcons",!1)
 B.Or=new A.cr(B.NI,14,B.bG,null,null)
 B.CP=new A.j(!0,B.bG,null,null,null,null,11.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aaK=new A.aL("Version 2.1.0 \xb7 reviewed 5 November 2026",null,B.CP,null,null,null,null,null,null,null)
-B.TA=s([B.Or,B.cJ,B.aaK],t.p)
-B.a0r=new A.nI(B.aD,B.l,B.bz,B.E,null,B.bq,null,0,B.TA,null)
+B.Ty=s([B.Or,B.cJ,B.aaK],t.p)
+B.a0r=new A.nI(B.aD,B.l,B.bz,B.E,null,B.bq,null,0,B.Ty,null)
 B.ce=new A.cz(null,4,null,null)
 B.a6U=new A.j(!0,B.bG,null,null,null,null,10.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aaW=new A.aL("\xa9 2026 Seizure Compass \u2014 Dr. Mohamed Najm",null,B.a6U,null,null,null,null,null,null,null)
-B.TE=s([B.a0q,B.aZ,B.a0r,B.ce,B.aaW],t.p)
-B.In=new A.iR(B.ar,B.l,B.bz,B.E,null,B.bq,null,0,B.TE,null)
+B.TD=s([B.a0q,B.aZ,B.a0r,B.ce,B.aaW],t.p)
+B.Im=new A.iR(B.ar,B.l,B.bz,B.E,null,B.bq,null,0,B.TD,null)
 B.l5=new A.i_(8,"liveTextInput")
 B.kV=new A.hZ("liveTextInput",B.l5)
 B.kZ=new A.i_(1,"copy")
@@ -98524,8 +98524,8 @@ B.Kt=new A.zJ(0,"noOpinion")
 B.Ku=new A.zJ(1,"enabled")
 B.fH=new A.zJ(2,"disabled")
 B.Kv=new A.LR(null)
-B.RS=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
-B.Kw=new A.pt(null,null,B.RS,B.oZ)
+B.RT=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
+B.Kw=new A.pt(null,null,B.RT,B.oZ)
 B.Kx=new A.mX(B.R,12)
 B.Ky=new A.mX(B.R,6)
 B.Kz=new A.mX(B.R,7)
@@ -98662,8 +98662,8 @@ B.ab6=new A.aL("If a weight, a localization or a reference looks wrong, email wh
 B.as=new A.cz(null,16,null,null)
 B.a0f=new A.Pm(null)
 B.QT=s([B.ab6,B.as,B.a0f],t.p)
-B.Ip=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.QT,null)
-B.Nh=new A.er(B.Ip,B.K,null,null,!1,null)
+B.Io=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.QT,null)
+B.Nh=new A.er(B.Io,B.K,null,null,!1,null)
 B.aaT=new A.aL("Seizure Compass is a clinical decision-support aid that estimates the relative probability of an epileptic seizure, PNES, syncope or another paroxysmal mimic from witnessed clinical features, and suggests a probable lobe of onset when a focal epileptic mechanism is likely. It is a teaching and clinical-reasoning aid, not a diagnostic device.",null,B.nH,null,null,null,null,null,null,null)
 B.Ni=new A.er(B.aaT,B.K,null,null,!1,null)
 B.f4=new A.j(!0,B.a1,null,null,null,null,15,B.Q,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -98677,9 +98677,9 @@ B.aef=new A.oo("Website","thetract.org","https://thetract.org/",!1,null)
 B.aeb=new A.oo("LinkedIn","linkedin.com/in/dr-mohamed-najm-aldeen","https://www.linkedin.com/in/dr-mohamed-najm-aldeen-aa6452135",!1,null)
 B.aee=new A.oo("GitHub","github.com/mahham20022-art","https://github.com/mahham20022-art/seizure-compass",!1,null)
 B.aec=new A.oo("Also","Najm ICUCalc","https://icucalc.thetract.org/",!0,null)
-B.Td=s([B.abq,B.jN,B.aaV,B.bm,B.aed,B.aef,B.aeb,B.aee,B.aec],t.p)
-B.Io=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.Td,null)
-B.Nj=new A.er(B.Io,B.K,null,null,!1,null)
+B.Tc=s([B.abq,B.jN,B.aaV,B.bm,B.aed,B.aef,B.aeb,B.aee,B.aec],t.p)
+B.In=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.Tc,null)
+B.Nj=new A.er(B.In,B.K,null,null,!1,null)
 B.adn=new A.eB("Not yet validated on patients. The weights are taken from published studies but the combined model has not been tested against video-EEG-confirmed diagnoses.",!1,null)
 B.adp=new A.eB("Naive Bayes assumes findings are independent. They are not; damping reduces but does not remove overconfidence, so treat high percentages with caution.",!1,null)
 B.adk=new A.eB("Decision support only. It does not replace clinical judgement, a specialist opinion or video-EEG.",!1,null)
@@ -98688,40 +98688,40 @@ B.adq=new A.eB("Epileptic seizures and PNES can coexist; the tool cannot detect 
 B.adr=new A.eB("Localization uses aura and semiology only. Rapid spread and non-localizing semiology can point to the wrong lobe.",!1,null)
 B.adl=new A.eB("Not a regulated medical device.",!0,null)
 B.Rl=s([B.adn,B.adp,B.adk,B.add,B.adq,B.adr,B.adl],t.p)
-B.Im=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.Rl,null)
-B.Nk=new A.er(B.Im,B.K,null,null,!1,null)
+B.Il=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.Rl,null)
+B.Nk=new A.er(B.Il,B.K,null,null,!1,null)
 B.abx=new A.aL("Dr. Mohamed Najm",null,B.f4,null,null,null,null,null,null,null)
 B.e9=new A.j(!0,B.af,null,null,null,null,13,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.abg=new A.aL("MBBS \xb7 FEBN \xb7 PGDip EM \xb7 MRCEM (Secondary)",null,B.e9,null,null,null,null,null,null,null)
 B.aap=new A.aL("MSc Neurology, Buckingham (in progress)",null,B.e9,null,null,null,null,null,null,null)
-B.RP=s([B.abx,B.ce,B.abg,B.jN,B.aap],t.p)
-B.Iq=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.RP,null)
-B.Nl=new A.er(B.Iq,B.K,null,null,!1,null)
+B.RQ=s([B.abx,B.ce,B.abg,B.jN,B.aap],t.p)
+B.Ip=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.RQ,null)
+B.Nl=new A.er(B.Ip,B.K,null,null,!1,null)
 B.jS=new A.j(!0,B.aq,null,null,null,null,12.5,null,null,null,null,null,1.4,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.abv=new A.aL("Onset unknown: nothing entered points to where the event began. Bilateral tonic\u2013clonic movements alone fit both focal-to-bilateral and generalized onset; an aura, early focal signs or the EEG decide it.",null,B.jS,null,null,null,null,null,null,null)
 B.Nm=new A.er(B.abv,B.K,null,null,!1,null)
 B.nE=new A.j(!0,B.aq,null,null,null,null,12.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.abm=new A.aL("No findings entered yet \u2014 the estimate equals the prior.",null,B.nE,null,null,null,null,null,null,null)
 B.Nn=new A.er(B.abm,B.K,null,null,!1,null)
-B.aaF=new A.aL("For: clinicians and trainees reasoning through a witnessed paroxysmal event. Not for patients or families to self-assess.\n\nIt does: weigh the features you enter, show which findings pushed the result each way, and suggest a lobe of onset when a focal mechanism is likely.\n\nIt does not: read EEG or imaging, replace video-EEG, decide treatment, or give a validated probability.\n\nYour data: nothing you enter is stored or sent anywhere; it stays in this page and is gone when you close it.",null,B.nH,null,null,null,null,null,null,null)
-B.No=new A.er(B.aaF,B.K,null,null,!1,null)
-B.RY=s(["Scoring (LITFL second review): a finding entered in two places, such as Todd's paresis or head version, now counts once.","A video-EEG with no ictal change no longer reads as proof of PNES in sleep-related hypermotor or focal aware presentations, where scalp EEG is often normal; the result flags the conflict.",'Tonic\u2013clonic movements alone now give "onset unknown" instead of generalized onset.',"Findings now count only in the setting their evidence comes from: recall and quick recovery no longer push focal aware, absence or frontal seizures toward PNES or syncope; brief duration no longer favours syncope when the semiology is focal or myoclonic.","Frontal hypermotor events from sleep are no longer read as PNES; a probable syncope names no lobe.","New warnings: convulsing at 5 minutes is status epilepticus; first event after 60; staring spells in the young. Atlas and pearls aligned with the scoring."],t.s)
-B.ady=new A.kq("2.1.0","1 December 2026",B.RY,!1,null)
-B.Tv=s(["Result screen (LITFL editor review): red flags now read as separate items, each with why it matters and what to do next.","Higher contrast on the result screen, and a still background behind it: no moving EEG lines behind the result."],t.s)
-B.adx=new A.kq("2.0.2","17 November 2026",B.Tv,!1,null)
+B.TA=s(["Scoring: a finding entered in two places, such as Todd's paresis or head version, now counts once.","A video-EEG with no ictal change no longer reads as proof of PNES in sleep-related hypermotor or focal aware presentations, where scalp EEG is often normal; the result flags the conflict.",'Tonic\u2013clonic movements alone now give "onset unknown" instead of generalized onset.',"Findings now count only in the setting their evidence comes from: recall and quick recovery no longer push focal aware, absence or frontal seizures toward PNES or syncope; brief duration no longer favours syncope when the semiology is focal or myoclonic.","Frontal hypermotor events from sleep are no longer read as PNES; a probable syncope names no lobe.","New warnings: convulsing at 5 minutes is status epilepticus; first event after 60; staring spells in the young. Atlas and pearls aligned with the scoring."],t.s)
+B.adv=new A.kq("2.1.0","1 December 2026",B.TA,!1,null)
+B.RH=s(["Result screen: red flags now read as separate items, each with why it matters and what to do next.","Higher contrast on the result screen, and a still background behind it: no moving EEG lines behind the result."],t.s)
+B.ady=new A.kq("2.0.2","17 November 2026",B.RH,!1,null)
 B.PP=s(["Calgary score: head turning now scores +2, as in Sheldon 2002 (was +1).","Content review: prolactin, visual aura, figure-of-4 and photosensitivity pearls corrected; ILAE 2017/2022 names for spasms, early infantile DEE and sleep-related hypermotor epilepsy."],t.s)
-B.adw=new A.kq("2.0.1","13 November 2026",B.PP,!1,null)
+B.adx=new A.kq("2.0.1","13 November 2026",B.PP,!1,null)
 B.QM=s(["New engine: naive-Bayes log-likelihood model with setting priors and damping of correlated signs.","Weights re-derived from published data with an evidence grade and source for each.","Corrected: ictal crying now favours PNES; urinary incontinence and a normal EEG no longer move the estimate; prolactin also rises after syncope; psychiatric history weighted down.","Added: eyes closed, waxing\u2013waning course, ictal recall, stertorous breathing, presyncopal prodrome, situational triggers, pallor, onset from sleep.","Calgary Syncope\u2013Seizure Score, cardiac and neurological red flags.","Lateralizing signs with side, and a hemisphere estimate.","Video-EEG and ECG results; EEG split into epileptiform vs non-specific.","Weight-of-evidence chart, named patterns, worked examples, copyable summary.","The Tract palette and typography, faster load, shareable URLs for every screen."],t.s)
-B.adv=new A.kq("2.0.0","5 November 2026",B.QM,!1,null)
+B.adw=new A.kq("2.0.0","5 November 2026",B.QM,!1,null)
 B.Qx=s(["Evidence and limits panel on the home screen.","Validation status, error reporting and this changelog added to About.","Basis and references shown under the result.",'"Evidence-based" and "confidence" wording replaced with plainer terms.'],t.s)
 B.ads=new A.kq("1.1.1","9 October 2026",B.Qx,!1,null)
 B.Sf=s(["Results labelled as heuristic weights, not probabilities.",'"Who it is for, and its limits" card.',"ILAE 2025 updated classification added to references."],t.s)
 B.adt=new A.kq("1.1.0","9 October 2026",B.Sf,!1,null)
-B.TJ=s(["First release: assessment wizard, localization explorer, seizure atlas, clinical pearls.","N/A option on yes/no questions."],t.s)
-B.adu=new A.kq("1.0.0","August 2026",B.TJ,!0,null)
-B.Sp=s([B.ady,B.adx,B.adw,B.adv,B.ads,B.adt,B.adu],t.p)
-B.Il=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.Sp,null)
-B.Np=new A.er(B.Il,B.K,null,null,!1,null)
+B.TI=s(["First release: assessment wizard, localization explorer, seizure atlas, clinical pearls.","N/A option on yes/no questions."],t.s)
+B.adu=new A.kq("1.0.0","August 2026",B.TI,!0,null)
+B.TJ=s([B.adv,B.ady,B.adx,B.adw,B.ads,B.adt,B.adu],t.p)
+B.Iq=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.TJ,null)
+B.No=new A.er(B.Iq,B.K,null,null,!1,null)
+B.aaF=new A.aL("For: clinicians and trainees reasoning through a witnessed paroxysmal event. Not for patients or families to self-assess.\n\nIt does: weigh the features you enter, show which findings pushed the result each way, and suggest a lobe of onset when a focal mechanism is likely.\n\nIt does not: read EEG or imaging, replace video-EEG, decide treatment, or give a validated probability.\n\nYour data: nothing you enter is stored or sent anywhere; it stays in this page and is gone when you close it.",null,B.nH,null,null,null,null,null,null,null)
+B.Np=new A.er(B.aaF,B.K,null,null,!1,null)
 B.ade=new A.eB("Differential: a naive-Bayes model. Each category starts from a prior set by the clinical setting (equal priors by default) and every finding adds a log-likelihood weight; a softmax turns the totals into probabilities.",!1,null)
 B.adi=new A.eB("Weights are the editor's conservative reading of published sensitivity, specificity and likelihood ratios (for example pooled LR+ \u2248 5 for ictal eye closure; lateral tongue bite specificity \u2248 100% vs PNES; urinary incontinence LR+ \u2248 0.9). Each carries a grade: A meta-analysis, systematic review or validated score; B cohort or video-EEG series; C expert teaching.",!1,null)
 B.adh=new A.eB("Probabilities are tempered and mixed with 5% of a uniform distribution, so the app never shows more than about 96%: certainty would be false precision for an unvalidated model.",!1,null)
@@ -98730,8 +98730,8 @@ B.ado=new A.eB("Calgary Syncope\u2013Seizure Score is computed exactly as publis
 B.adf=new A.eB("Cardiac and neurological red flags (ESC 2018 high-risk features and others) are never averaged into the estimate; they are shown first.",!1,null)
 B.adm=new A.eB("Lateralization uses approximate positive predictive values of lateralizing signs (Loddenkemper & Kotagal 2005), assuming left-hemisphere dominance.",!1,null)
 B.adg=new A.eB("Localization weights and some category weights (grade C) remain teaching-based.",!0,null)
-B.Tt=s([B.ade,B.adi,B.adh,B.adj,B.ado,B.adf,B.adm,B.adg],t.p)
-B.Ik=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.Tt,null)
+B.Ts=s([B.ade,B.adi,B.adh,B.adj,B.ado,B.adf,B.adm,B.adg],t.p)
+B.Ik=new A.iR(B.ar,B.l,B.n,B.p,null,B.bq,null,0,B.Ts,null)
 B.Nq=new A.er(B.Ik,B.K,null,null,!1,null)
 B.iV=new A.Mx(0,"forward")
 B.ql=new A.Mx(1,"reverse")
@@ -98886,11 +98886,11 @@ B.qF=new A.AW(0,"opportunity")
 B.m7=new A.AW(2,"mandatory")
 B.qG=new A.AW(3,"endOfText")
 B.HX=new A.z(0.14901960784313725,1,1,1,B.f)
-B.Tf=s([B.HX,B.z,B.ep],t.t_)
-B.Sy=s([0,0.45,1],t.n)
-B.PF=new A.fw(B.dd,B.hQ,B.c6,B.Tf,B.Sy,null)
-B.T4=s([B.dJ,B.i5],t.t_)
-B.PH=new A.fw(B.dd,B.hQ,B.c6,B.T4,null,null)
+B.Te=s([B.HX,B.z,B.ep],t.t_)
+B.Sx=s([0,0.45,1],t.n)
+B.PF=new A.fw(B.dd,B.hQ,B.c6,B.Te,B.Sx,null)
+B.T3=s([B.dJ,B.i5],t.t_)
+B.PH=new A.fw(B.dd,B.hQ,B.c6,B.T3,null,null)
 B.PI=new A.a9v(1,"drawer")
 B.PJ=new A.uM(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.qH=new A.qa(0,"threeLine")
@@ -98917,17 +98917,17 @@ B.ad2=new A.o8(1,"contain")
 B.Dh=new A.o8(2,"cover")
 B.PO=s([B.ad1,B.ad2,B.Dh],A.ac("x<o8>"))
 B.Sm=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
-B.RT=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
+B.RU=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.TL=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.PR=s([B.Sm,B.RT,B.TL],t.zg)
+B.PR=s([B.Sm,B.RU,B.TL],t.zg)
 B.qK=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
 B.Qi=s([4,9,14,19],t.t)
-B.Te=s([137,80,78,71,13,10,26,10],t.Z)
+B.Td=s([137,80,78,71,13,10,26,10],t.Z)
 B.OA=new A.n5(0,"png")
 B.OI=new A.jX(B.OA,!1,0,"png")
-B.Oy=new A.li(B.Te,B.OI,0,"png")
-B.Tk=s([71,73,70,56,55,97],t.Z)
-B.Ox=new A.li(B.Tk,B.iX,1,"gif87a")
+B.Oy=new A.li(B.Td,B.OI,0,"png")
+B.Tj=s([71,73,70,56,55,97],t.Z)
+B.Ox=new A.li(B.Tj,B.iX,1,"gif87a")
 B.Sh=s([71,73,70,56,57,97],t.Z)
 B.Ow=new A.li(B.Sh,B.iX,2,"gif89a")
 B.PS=s([255,216,255],t.Z)
@@ -98953,10 +98953,10 @@ B.qL=s([B.Nx,B.Nv,B.Nu,B.Nt,B.Nw,B.Nz,B.Ny,B.Ns],A.ac("x<iY>"))
 B.oe=new A.Hb(0,"named")
 B.DD=new A.Hb(1,"anonymous")
 B.Qu=s([B.oe,B.DD],A.ac("x<Hb>"))
-B.RW=s([0.41233895,0.35762064,0.18051042],t.n)
+B.RX=s([0.41233895,0.35762064,0.18051042],t.n)
 B.R5=s([0.2126,0.7152,0.0722],t.n)
-B.TD=s([0.01932141,0.11916382,0.95034478],t.n)
-B.Qw=s([B.RW,B.R5,B.TD],t.zg)
+B.TC=s([0.01932141,0.11916382,0.95034478],t.n)
+B.Qw=s([B.RX,B.R5,B.TC],t.zg)
 B.qM=s([0,4,12,1,5,13,3,7,15],t.t)
 B.ME=new A.aV("prolonged_standing","Prolonged standing or sitting, heat, crowd")
 B.MV=new A.aV("presyncope_lightheaded","Light-headed / about to faint")
@@ -98971,32 +98971,32 @@ B.Qz=s(["Behavioral arrest with impaired responsiveness","Oroalimentary and/or m
 B.a1a=new A.cd("Focal impaired awareness seizure","Focal","A focal seizure with altered awareness or responsiveness, classically of temporal lobe onset, often with automatisms.",B.Qz,"Focal (most often temporal) rhythmic ictal discharge; interictal temporal spikes.","Impaired awareness at any point is what defines it; automatisms are common but not required.",!1)
 B.QQ=s(["Tonic stiffening then clonic jerking","Cyanosis and lateral tongue biting are common","Urinary incontinence may occur","Prolonged postictal confusion and sleepiness"],t.s)
 B.a1w=new A.cd("Generalized tonic-clonic seizure","Generalized","Bilateral tonic stiffening followed by clonic jerking with loss of consciousness from onset. A convulsion that starts focally is classed as focal to bilateral tonic-clonic (ILAE 2017).",B.QQ,"Generalized high-amplitude polyspike or spike-wave discharge; marked postictal generalized voltage attenuation.","Lateral tongue bite and prolonged postictal confusion are the two most useful bedside discriminators from PNES.",!1)
-B.SU=s(["Typically lasts under 10-20 seconds","No aura and no postictal state","Can be provoked by 3 minutes of hyperventilation in clinic","Usual onset in childhood"],t.s)
-B.a1x=new A.cd("Absence seizure","Generalized","Brief, abrupt-onset and abrupt-offset staring spells with impaired awareness and no postictal confusion.",B.SU,"Classic generalized 3 Hz spike-and-wave discharge.","Hyperventilation testing in clinic can reliably provoke a typical absence seizure.",!1)
+B.ST=s(["Typically lasts under 10-20 seconds","No aura and no postictal state","Can be provoked by 3 minutes of hyperventilation in clinic","Usual onset in childhood"],t.s)
+B.a1x=new A.cd("Absence seizure","Generalized","Brief, abrupt-onset and abrupt-offset staring spells with impaired awareness and no postictal confusion.",B.ST,"Classic generalized 3 Hz spike-and-wave discharge.","Hyperventilation testing in clinic can reliably provoke a typical absence seizure.",!1)
 B.Rm=s(["Very brief (under 1 second) jerks","Often clustered shortly after awakening","Seen in juvenile myoclonic epilepsy and the progressive myoclonic epilepsies"],t.s)
 B.a1e=new A.cd("Myoclonic seizure","Generalized","Sudden, brief, shock-like jerks, usually bilateral, without loss of consciousness if isolated.",B.Rm,"Generalized polyspike-and-wave discharge time-locked to the jerk.","Ask specifically about morning jerks causing dropped objects \u2014 a classic clue to juvenile myoclonic epilepsy.",!1)
-B.Ti=s(["Sudden, brief loss of tone","High risk of head/facial injury from falls","Common in Lennox-Gastaut syndrome"],t.s)
-B.a1b=new A.cd("Atonic seizure","Generalized",'Sudden loss of muscle tone causing a head nod or full collapse ("drop attack").',B.Ti,"Generalized slow spike-and-wave, or a generalized electrodecremental (voltage attenuation) pattern.","Consider a protective helmet for patients with frequent atonic drop attacks.",!1)
-B.Tj=s(["Sustained, non-rhythmic stiffening","Frequently arises from sleep","Common in Lennox-Gastaut syndrome"],t.s)
-B.a1n=new A.cd("Tonic seizure","Generalized","Sustained stiffening of the limbs and/or trunk lasting seconds, often nocturnal.",B.Tj,"Generalized low-voltage fast activity or an electrodecremental response.",null,!1)
-B.ST=s(["Rhythmic, repetitive jerking","No preceding tonic stiffening","Most common in the neonatal/infant period"],t.s)
-B.a1u=new A.cd("Clonic seizure","Generalized","Rhythmic bilateral jerking without a preceding tonic phase; most common in neonates and young infants.",B.ST,"Generalized rhythmic spike or polyspike activity.",null,!1)
+B.Th=s(["Sudden, brief loss of tone","High risk of head/facial injury from falls","Common in Lennox-Gastaut syndrome"],t.s)
+B.a1b=new A.cd("Atonic seizure","Generalized",'Sudden loss of muscle tone causing a head nod or full collapse ("drop attack").',B.Th,"Generalized slow spike-and-wave, or a generalized electrodecremental (voltage attenuation) pattern.","Consider a protective helmet for patients with frequent atonic drop attacks.",!1)
+B.Ti=s(["Sustained, non-rhythmic stiffening","Frequently arises from sleep","Common in Lennox-Gastaut syndrome"],t.s)
+B.a1n=new A.cd("Tonic seizure","Generalized","Sustained stiffening of the limbs and/or trunk lasting seconds, often nocturnal.",B.Ti,"Generalized low-voltage fast activity or an electrodecremental response.",null,!1)
+B.SS=s(["Rhythmic, repetitive jerking","No preceding tonic stiffening","Most common in the neonatal/infant period"],t.s)
+B.a1u=new A.cd("Clonic seizure","Generalized","Rhythmic bilateral jerking without a preceding tonic phase; most common in neonates and young infants.",B.SS,"Generalized rhythmic spike or polyspike activity.",null,!1)
 B.Ru=s(["Mirthless, stereotyped laughter","Awareness may be preserved or impaired","Strongly associated with hypothalamic hamartoma; can also arise from temporal/frontal lesions"],t.s)
 B.a1l=new A.cd("Gelastic seizure","Focal (hypothalamic)","Stereotyped, mirthless laughter without genuine mirth, classically caused by a hypothalamic hamartoma.",B.Ru,"Often unremarkable on scalp EEG given the deep hypothalamic origin; intracranial recording may be needed.","Gelastic seizures with precocious puberty in a child should prompt MRI for a hypothalamic hamartoma.",!1)
 B.So=s(["Stereotyped, mirthless crying","Also associated with hypothalamic hamartoma"],t.s)
 B.a1v=new A.cd("Dacrystic seizure","Focal (hypothalamic)","The rarer counterpart of gelastic seizures, with stereotyped crying rather than laughing.",B.So,"Similar to gelastic seizures \u2014 often unremarkable on scalp EEG.",null,!1)
-B.TC=s(["Perimenstrual (C1), periovulatory (C2), or luteal-inadequate (C3) patterns","Diagnosed with a seizure diary correlated to a menstrual calendar","May respond to adjunctive cyclical progesterone or acetazolamide"],t.s)
-B.a1p=new A.cd("Catamenial epilepsy","Epilepsy pattern","Seizures that cluster in relation to the menstrual cycle, driven by cyclical estrogen (proconvulsant) and progesterone (anticonvulsant) fluctuation.",B.TC,"Reflects the patient's underlying focal or generalized epilepsy.","A seizure diary kept alongside a menstrual calendar is the key diagnostic tool.",!1)
+B.TB=s(["Perimenstrual (C1), periovulatory (C2), or luteal-inadequate (C3) patterns","Diagnosed with a seizure diary correlated to a menstrual calendar","May respond to adjunctive cyclical progesterone or acetazolamide"],t.s)
+B.a1p=new A.cd("Catamenial epilepsy","Epilepsy pattern","Seizures that cluster in relation to the menstrual cycle, driven by cyclical estrogen (proconvulsant) and progesterone (anticonvulsant) fluctuation.",B.TB,"Reflects the patient's underlying focal or generalized epilepsy.","A seizure diary kept alongside a menstrual calendar is the key diagnostic tool.",!1)
 B.S4=s(["Stereotyped trigger-to-seizure relationship","Includes photosensitive, reading, musicogenic, hot water and startle epilepsy","Trigger avoidance is a first-line management strategy"],t.s)
 B.a1h=new A.cd("Reflex epilepsy","Reflex epilepsy","An umbrella term for seizures consistently triggered by a specific sensory stimulus or activity.",B.S4,"Trigger-specific findings, e.g. a photoparoxysmal response to intermittent photic stimulation.",null,!1)
 B.RF=s(["Photoparoxysmal response on intermittent photic stimulation","Often generalized tonic-clonic or myoclonic seizures","More common in children and adolescents with genetic generalized epilepsy"],t.s)
 B.a18=new A.cd("Photosensitive epilepsy","Reflex epilepsy","Seizures triggered by flickering light or high-contrast patterns (strobe lights, screens, video games).",B.RF,"Photoparoxysmal response to intermittent photic stimulation.","Covering one eye when exposed to flicker sharply reduces the photoparoxysmal response; blue-tinted (Z1) lenses also help.",!1)
-B.Ss=s(["Perioral/jaw myoclonus while reading","May generalize if the trigger is not stopped","Usually a benign, genetically determined reflex epilepsy"],t.s)
-B.a1j=new A.cd("Reading epilepsy","Reflex epilepsy","Jaw or perioral myoclonus triggered specifically by reading, especially aloud, which can progress to a generalized seizure if reading continues.",B.Ss,"Focal (perisylvian/language network) discharges triggered by reading.",null,!1)
+B.Sr=s(["Perioral/jaw myoclonus while reading","May generalize if the trigger is not stopped","Usually a benign, genetically determined reflex epilepsy"],t.s)
+B.a1j=new A.cd("Reading epilepsy","Reflex epilepsy","Jaw or perioral myoclonus triggered specifically by reading, especially aloud, which can progress to a generalized seizure if reading continues.",B.Sr,"Focal (perisylvian/language network) discharges triggered by reading.",null,!1)
 B.Sk=s(["Trigger is highly individual-specific music","Usually temporal lobe (often right-sided) semiology","Very rare"],t.s)
 B.a1s=new A.cd("Musicogenic epilepsy","Reflex epilepsy","A rare reflex epilepsy in which specific music triggers a seizure, typically of temporal lobe onset.",B.Sk,"Temporal discharges elicited during the triggering stimulus.",null,!1)
-B.Tr=s(["Triggered specifically by hot water exposure, especially over the head","Often focal seizures with impaired awareness"],t.s)
-B.a1c=new A.cd("Hot water epilepsy","Reflex epilepsy","Seizures triggered by contact with hot water, classically while bathing; more prevalent in some geographic populations.",B.Tr,"Focal temporal discharge.",null,!1)
+B.Tq=s(["Triggered specifically by hot water exposure, especially over the head","Often focal seizures with impaired awareness"],t.s)
+B.a1c=new A.cd("Hot water epilepsy","Reflex epilepsy","Seizures triggered by contact with hot water, classically while bathing; more prevalent in some geographic populations.",B.Tq,"Focal temporal discharge.",null,!1)
 B.Sd=s(["Triggered by an unexpected startle","Often associated with an underlying structural brain abnormality or perinatal injury","Asymmetric tonic posturing is typical"],t.s)
 B.a19=new A.cd("Startle epilepsy","Reflex epilepsy","Seizures triggered by a sudden, unexpected stimulus (loud noise, tap), typically producing an asymmetric tonic seizure.",B.Sd,"Rapid generalized or bilateral discharge time-locked to the startle stimulus.",null,!1)
 B.RB=s(["Onset typically 3-12 months of age","Clustered brief spasms (flexion, extension, or mixed)","Developmental regression is a red flag","Requires urgent evaluation; first-line is hormonal therapy (ACTH or high-dose prednisolone) or vigabatrin (first choice in tuberous sclerosis)"],t.s)
@@ -99005,10 +99005,10 @@ B.PU=s(["Early-morning myoclonic jerks, often shortly after awakening","Generali
 B.a1q=new A.cd("Juvenile myoclonic epilepsy","Epilepsy syndrome","One of the commonest genetic generalized epilepsy syndromes, presenting in adolescence with morning myoclonic jerks.",B.PU,"Generalized polyspike-and-wave, often with a photosensitive response.",'Ask every adolescent with "clumsiness" or morning jerks about JME before labeling episodes non-epileptic.',!1)
 B.QS=s(["Forced/resisted eye closure","Asynchronous limb thrashing, side-to-side head shaking","Waxing-and-waning course; often prolonged (over 2 minutes)","Pelvic thrusting","Preserved awareness during bilateral limb movement is a specific sign"],t.s)
 B.a17=new A.cd("Psychogenic Non-Epileptic Seizure (PNES)","Non-epileptic","Episodes resembling seizures caused by psychological factors rather than abnormal cortical electrical activity; confirmed by video-EEG capturing a typical event without an ictal correlate.",B.QS,"No ictal epileptiform correlate on video-EEG during a typical captured event.","PNES and epilepsy commonly coexist \u2014 a PNES diagnosis does not exclude comorbid epilepsy.",!1)
-B.Tw=s(["Presyncopal prodrome: lightheadedness, tunnel vision, diaphoresis, nausea","Brief duration of jerking, usually under 30 seconds","Rapid, full recovery without prolonged postictal confusion","Situational triggers: prolonged standing, pain, venipuncture, micturition/defecation"],t.s)
-B.a1y=new A.cd("Convulsive syncope","Non-epileptic","Transient loss of consciousness from cerebral hypoperfusion accompanied by brief myoclonic jerks or tonic posturing \u2014 a common seizure mimic.",B.Tw,"Generalized slowing then flattening during hypoperfusion, normalizing rapidly afterward \u2014 no epileptiform correlate.","Convulsive syncope is one of the commonest reasons adults are wrongly diagnosed with epilepsy.",!1)
-B.T6=s(["Onset under 1 year, often triggered by fever or heat","Prolonged, often hemiclonic seizures progressing to multiple seizure types","Developmental regression/plateau typically emerges in the second year","High risk of status epilepticus and SUDEP"],t.s)
-B.a1d=new A.cd("Dravet syndrome","Rare / genetic syndrome","Severe myoclonic epilepsy of infancy, usually caused by an SCN1A sodium-channel mutation, beginning with prolonged febrile/hemiclonic seizures in the first year of life.",B.T6,"Often normal early, later generalized and multifocal spike-wave activity; photosensitivity is common.","A first prolonged febrile seizure before 12 months, especially hemiclonic or heat-triggered, should prompt SCN1A genetic testing for Dravet syndrome.",!0)
+B.Tu=s(["Presyncopal prodrome: lightheadedness, tunnel vision, diaphoresis, nausea","Brief duration of jerking, usually under 30 seconds","Rapid, full recovery without prolonged postictal confusion","Situational triggers: prolonged standing, pain, venipuncture, micturition/defecation"],t.s)
+B.a1y=new A.cd("Convulsive syncope","Non-epileptic","Transient loss of consciousness from cerebral hypoperfusion accompanied by brief myoclonic jerks or tonic posturing \u2014 a common seizure mimic.",B.Tu,"Generalized slowing then flattening during hypoperfusion, normalizing rapidly afterward \u2014 no epileptiform correlate.","Convulsive syncope is one of the commonest reasons adults are wrongly diagnosed with epilepsy.",!1)
+B.T5=s(["Onset under 1 year, often triggered by fever or heat","Prolonged, often hemiclonic seizures progressing to multiple seizure types","Developmental regression/plateau typically emerges in the second year","High risk of status epilepticus and SUDEP"],t.s)
+B.a1d=new A.cd("Dravet syndrome","Rare / genetic syndrome","Severe myoclonic epilepsy of infancy, usually caused by an SCN1A sodium-channel mutation, beginning with prolonged febrile/hemiclonic seizures in the first year of life.",B.T5,"Often normal early, later generalized and multifocal spike-wave activity; photosensitivity is common.","A first prolonged febrile seizure before 12 months, especially hemiclonic or heat-triggered, should prompt SCN1A genetic testing for Dravet syndrome.",!0)
 B.R9=s(['Triad: tonic, atonic ("drop") and atypical absence seizures',"Usual onset age 3-5 years","Intellectual disability/developmental regression is common","Often refractory to standard anti-seizure medications"],t.s)
 B.a1r=new A.cd("Lennox-Gastaut syndrome","Rare / genetic syndrome","A severe childhood-onset epileptic encephalopathy with multiple seizure types, cognitive impairment, and a characteristic slow spike-wave EEG pattern.",B.R9,"Interictal slow (<2.5 Hz) generalized spike-and-wave; bursts of generalized paroxysmal fast activity during sleep.","Drop attacks plus atypical absences plus a slow spike-wave EEG pattern should raise suspicion for Lennox-Gastaut syndrome rather than typical absence epilepsy.",!0)
 B.Rw=s(["Onset typically age 3-7 years","Regression of previously normal language, especially auditory verbal agnosia","Overt seizures occur in about 70-80% of cases, so their absence does not exclude it","Behavioral change is common"],t.s)
@@ -99019,10 +99019,10 @@ B.QE=s(["Usual onset in childhood","Frequent, drug-resistant focal motor seizure
 B.a1i=new A.cd("Rasmussen encephalitis","Rare / genetic syndrome","A rare, progressive inflammatory disease of one cerebral hemisphere causing drug-resistant focal seizures, often epilepsia partialis continua, with progressive hemiparesis and cognitive decline.",B.QE,"Progressive unihemispheric slowing with multifocal epileptiform discharges over the affected hemisphere.","Progressive unilateral weakness accompanying drug-resistant focal seizures in a child should raise suspicion for Rasmussen encephalitis and prompt MRI for unihemispheric atrophy.",!0)
 B.S3=s(["Continuous or near-continuous focal clonic jerking, classically of a hand or face","Awareness usually preserved","Can persist for hours to years despite treatment","Causes include Rasmussen encephalitis, stroke, tumor, and metabolic derangement (e.g. non-ketotic hyperglycemia)"],t.s)
 B.a1t=new A.cd("Epilepsia partialis continua","Rare / genetic syndrome","A rare form of focal motor status epilepticus with continuous, rhythmic clonic jerking of a body part, sometimes lasting days to years, usually with preserved awareness.",B.S3,"May show focal epileptiform discharges time-locked to the jerking, but scalp EEG is often unremarkable given the small cortical generator.","A normal scalp EEG does not exclude epilepsia partialis continua \u2014 the diagnosis is primarily clinical.",!0)
-B.TH=s(["Clusters of brief (usually under 2 minutes), stereotyped hypermotor/hyperkinetic seizures during sleep","Onset usually in childhood or adolescence; a family history in a minority","Frequently confused with NREM parasomnias (sleepwalking, night terrors)","Preserved awareness is common, distinguishing it from typical parasomnias"],t.s)
-B.a16=new A.cd("Sleep-related hypermotor epilepsy (SHE; formerly nocturnal frontal lobe epilepsy)","Rare / genetic syndrome","Renamed sleep-related hypermotor epilepsy in 2016. The familial form is linked to nicotinic receptor genes (CHRNA4, CHRNB2), though most cases are sporadic. It causes brief, clustered hypermotor seizures during sleep, frequently misdiagnosed as a parasomnia.",B.TH,"Scalp EEG is frequently normal or non-localizing given the frontal, often mesial, seizure onset.","Stereotyped events that cluster within a night, at any time of night, favor SHE over an NREM parasomnia; a family history points to the familial form (formerly ADNFLE). A negative scalp video-EEG does not exclude it.",!0)
-B.RQ=s(["Peak onset age 3-6 years","Prominent ictal autonomic symptoms: vomiting, pallor, eye deviation","Seizures can be prolonged (autonomic status epilepticus), even though isolated events are otherwise benign","Usually resolves spontaneously within a few years"],t.s)
-B.a1m=new A.cd("Panayiotopoulos syndrome","Rare / genetic syndrome","A self-limited childhood focal epilepsy dominated by autonomic ictal features \u2014 most strikingly prominent vomiting \u2014 usually during sleep, with an excellent long-term prognosis.",B.RQ,"Multifocal, often occipital, spikes; interictal EEG can also be normal.","Recurrent nocturnal vomiting with impaired awareness in a young child is a classic, under-recognized presentation of Panayiotopoulos syndrome, not gastroenteritis.",!0)
+B.TG=s(["Clusters of brief (usually under 2 minutes), stereotyped hypermotor/hyperkinetic seizures during sleep","Onset usually in childhood or adolescence; a family history in a minority","Frequently confused with NREM parasomnias (sleepwalking, night terrors)","Preserved awareness is common, distinguishing it from typical parasomnias"],t.s)
+B.a16=new A.cd("Sleep-related hypermotor epilepsy (SHE; formerly nocturnal frontal lobe epilepsy)","Rare / genetic syndrome","Renamed sleep-related hypermotor epilepsy in 2016. The familial form is linked to nicotinic receptor genes (CHRNA4, CHRNB2), though most cases are sporadic. It causes brief, clustered hypermotor seizures during sleep, frequently misdiagnosed as a parasomnia.",B.TG,"Scalp EEG is frequently normal or non-localizing given the frontal, often mesial, seizure onset.","Stereotyped events that cluster within a night, at any time of night, favor SHE over an NREM parasomnia; a family history points to the familial form (formerly ADNFLE). A negative scalp video-EEG does not exclude it.",!0)
+B.RR=s(["Peak onset age 3-6 years","Prominent ictal autonomic symptoms: vomiting, pallor, eye deviation","Seizures can be prolonged (autonomic status epilepticus), even though isolated events are otherwise benign","Usually resolves spontaneously within a few years"],t.s)
+B.a1m=new A.cd("Panayiotopoulos syndrome","Rare / genetic syndrome","A self-limited childhood focal epilepsy dominated by autonomic ictal features \u2014 most strikingly prominent vomiting \u2014 usually during sleep, with an excellent long-term prognosis.",B.RR,"Multifocal, often occipital, spikes; interictal EEG can also be normal.","Recurrent nocturnal vomiting with impaired awareness in a young child is a classic, under-recognized presentation of Panayiotopoulos syndrome, not gastroenteritis.",!0)
 B.j1=s([B.a1g,B.a1a,B.a1w,B.a1x,B.a1e,B.a1b,B.a1n,B.a1u,B.a1l,B.a1v,B.a1p,B.a1h,B.a18,B.a1j,B.a1s,B.a1c,B.a19,B.a1k,B.a1q,B.a17,B.a1y,B.a1d,B.a1r,B.a1f,B.a1o,B.a1i,B.a1t,B.a16,B.a1m],A.ac("x<cd>"))
 B.ae0=new A.ha(0,1)
 B.ae5=new A.ha(0.5,1)
@@ -99045,8 +99045,8 @@ B.QP=s([B.d8,B.e7,B.d9,B.hD,B.bd,B.jO],A.ac("x<m0>"))
 B.QR=s([0,0.4,1],t.n)
 B.Rv=s([2,1.13276676],t.n)
 B.PX=s([2.18349805,1.20311921],t.n)
-B.SV=s([2.33888662,1.28698796],t.n)
-B.SZ=s([2.48660575,1.36351941],t.n)
+B.SU=s([2.33888662,1.28698796],t.n)
+B.SY=s([2.48660575,1.36351941],t.n)
 B.QZ=s([2.62226596,1.44717976],t.n)
 B.Rg=s([2.7514899,1.53385819],t.n)
 B.Se=s([3.36298265,1.98288283],t.n)
@@ -99054,7 +99054,7 @@ B.RG=s([4.08649929,2.23811846],t.n)
 B.S1=s([4.85481134,2.47563463],t.n)
 B.R4=s([5.62945551,2.72948597],t.n)
 B.Rx=s([6.43023796,2.98020421],t.n)
-B.qO=s([B.Rv,B.PX,B.SV,B.SZ,B.QZ,B.Rg,B.Se,B.RG,B.S1,B.R4,B.Rx],t.zg)
+B.qO=s([B.Rv,B.PX,B.SU,B.SY,B.QZ,B.Rg,B.Se,B.RG,B.S1,B.R4,B.Rx],t.zg)
 B.a_R=new A.U("M30 136 C30 118 36 104 46 92",20)
 B.a_k=new A.U("M84 50 C70 58 58 66 50 78",18)
 B.a_m=new A.U("M262 66 C286 72 304 82 318 94",20)
@@ -99192,40 +99192,40 @@ B.E5=new A.Kl(2,"outer")
 B.pa=new A.z(0.09803921568627451,0,0,0,B.f)
 B.h=new A.f(0,0)
 B.ER=new A.bk(0.2,B.E5,B.pa,B.h,11)
-B.RV=s([B.ER],t.V)
+B.RW=s([B.ER],t.V)
 B.Cr=new A.DD(0,"left")
 B.Cs=new A.DD(1,"right")
 B.S_=s([B.Cr,B.Cs],A.ac("x<DD>"))
 B.bj=new A.cm(0,"temporal")
 B.Rh=s(["D\xe9j\xe0 vu / jamais vu","Epigastric rising sensation","Fear or anxiety","Olfactory or gustatory hallucination"],t.s)
 B.R8=s(["Behavioral arrest with impaired awareness","Oroalimentary automatisms (lip smacking, chewing)","Hand automatisms (fumbling, picking)","Dystonic posturing of the contralateral hand","Postictal confusion; aphasia if dominant hemisphere"],t.s)
-B.T8=s(["Frontal lobe seizure (briefer, more often nocturnal, rapid evolution to bilateral tonic-clonic)","Psychogenic non-epileptic seizure","Transient global amnesia","Panic attack"],t.s)
-B.TQ=new A.j5(B.bj,B.Rh,B.R8,"Anterior/mid-temporal interictal spikes or sharp waves; ictal rhythmic theta over the temporal region.","Mesial temporal sclerosis (hippocampal atrophy/T2-FLAIR signal change), low-grade tumor (DNET, ganglioglioma), or focal cortical dysplasia.",B.T8)
+B.T7=s(["Frontal lobe seizure (briefer, more often nocturnal, rapid evolution to bilateral tonic-clonic)","Psychogenic non-epileptic seizure","Transient global amnesia","Panic attack"],t.s)
+B.TQ=new A.j5(B.bj,B.Rh,B.R8,"Anterior/mid-temporal interictal spikes or sharp waves; ictal rhythmic theta over the temporal region.","Mesial temporal sclerosis (hippocampal atrophy/T2-FLAIR signal change), low-grade tumor (DNET, ganglioglioma), or focal cortical dysplasia.",B.T7)
 B.co=new A.cm(1,"frontal")
 B.QL=s(["Often none, or brief non-specific somatosensory aura","Sense of urge to move"],t.s)
 B.R6=s(["Hypermotor/hyperkinetic activity (thrashing, kicking)","Bicycling leg movements","Figure-of-4 sign and fencing (M2e) posture","Asymmetric tonic limb posturing","Vocalization or screaming","Brief, frequent, clustered, often nocturnal events with rapid recovery"],t.s)
 B.S0=s(["NREM parasomnia / arousal disorder","Psychogenic non-epileptic seizure (hypermotor overlap is a recognized pitfall)","Paroxysmal kinesigenic dyskinesia"],t.s)
 B.TS=new A.j5(B.co,B.QL,B.R6,"Frequently normal or non-localizing on scalp interictal recording due to deep/rapidly propagating onset; ictal frontal fast activity when captured.","Often MRI-negative; focal cortical dysplasia is the leading identifiable substrate.",B.S0)
 B.eJ=new A.cm(2,"parietal")
-B.SX=s(["Contralateral tingling, numbness, or pain","Disturbed body image / asomatognosia","Illusion of movement"],t.s)
-B.Tb=s(["Sensory Jacksonian march","Rapid spread to adjacent frontal or temporal cortex, producing motor or automatism semiology that can mask the parietal onset"],t.s)
-B.T1=s(["Sensory transient ischemic attack","Migraine with sensory aura"],t.s)
-B.TP=new A.j5(B.eJ,B.SX,B.Tb,"Interictal parietal spikes are often subtle or absent on scalp EEG.","Parietal cortical lesion or focal cortical dysplasia.",B.T1)
+B.SW=s(["Contralateral tingling, numbness, or pain","Disturbed body image / asomatognosia","Illusion of movement"],t.s)
+B.Ta=s(["Sensory Jacksonian march","Rapid spread to adjacent frontal or temporal cortex, producing motor or automatism semiology that can mask the parietal onset"],t.s)
+B.T0=s(["Sensory transient ischemic attack","Migraine with sensory aura"],t.s)
+B.TP=new A.j5(B.eJ,B.SW,B.Ta,"Interictal parietal spikes are often subtle or absent on scalp EEG.","Parietal cortical lesion or focal cortical dysplasia.",B.T0)
 B.eK=new A.cm(3,"occipital")
 B.Sl=s(["Elementary visual hallucinations (flashing lights, colored circles/spots)","Transient visual field deficit or blindness"],t.s)
-B.RH=s(["Eye deviation and/or nystagmus","Repetitive eyelid blinking or fluttering","May spread to temporal or frontal cortex with secondary semiology"],t.s)
+B.RI=s(["Eye deviation and/or nystagmus","Repetitive eyelid blinking or fluttering","May spread to temporal or frontal cortex with secondary semiology"],t.s)
 B.QF=s(["Migraine with visual aura (typically a slower-evolving, spreading scintillating scotoma over 15-30 minutes)","Occipital stroke / TIA"],t.s)
-B.TT=new A.j5(B.eK,B.Sl,B.RH,"Occipital spikes; photoparoxysmal response may be seen.","Occipital lesion or cortical dysplasia; consider self-limited occipital epilepsies (Panayiotopoulos, Gastaut type) in children.",B.QF)
+B.TT=new A.j5(B.eK,B.Sl,B.RI,"Occipital spikes; photoparoxysmal response may be seen.","Occipital lesion or cortical dysplasia; consider self-limited occipital epilepsies (Panayiotopoulos, Gastaut type) in children.",B.QF)
 B.bw=new A.cm(4,"insular")
-B.Th=s(["Laryngeal discomfort or constriction, choking sensation","Epigastric rising sensation","Perioral or facial paresthesia"],t.s)
+B.Tg=s(["Laryngeal discomfort or constriction, choking sensation","Epigastric rising sensation","Perioral or facial paresthesia"],t.s)
 B.R7=s(["Dysautonomia (tachycardia, flushing)","Dysphagia or a sensation of throat tightness","Painful unilateral somatosensory sensation"],t.s)
-B.RO=s(["Temporal lobe seizure (frequently confused given overlapping aura)","Panic attack"],t.s)
-B.TR=new A.j5(B.bw,B.Th,B.R7,"Often silent or non-localizing on scalp EEG owing to the deep insular location.","Insular lesion or focal cortical dysplasia.",B.RO)
+B.RP=s(["Temporal lobe seizure (frequently confused given overlapping aura)","Panic attack"],t.s)
+B.TR=new A.j5(B.bw,B.Tg,B.R7,"Often silent or non-localizing on scalp EEG owing to the deep insular location.","Insular lesion or focal cortical dysplasia.",B.RP)
 B.cD=new A.cm(5,"generalized")
-B.Tc=s(["Usually none","Occasionally a non-localizing prodrome (irritability, mood change) hours beforehand"],t.s)
+B.Tb=s(["Usually none","Occasionally a non-localizing prodrome (irritability, mood change) hours beforehand"],t.s)
 B.RZ=s(["Bilateral tonic-clonic activity from onset","Absence: abrupt onset/offset staring with impaired awareness","Myoclonic jerks, typically on awakening","Atonic drop attacks"],t.s)
 B.RC=s(["Convulsive syncope","Psychogenic non-epileptic seizure","Cardiac arrhythmia (for drop attacks / atonic-like collapse)"],t.s)
-B.TU=new A.j5(B.cD,B.Tc,B.RZ,"Generalized spike-wave discharges (classically ~3 Hz in absence seizures; polyspike-wave in juvenile myoclonic epilepsy).","Usually normal \u2014 most genetic generalized epilepsies are not associated with a structural lesion.",B.RC)
+B.TU=new A.j5(B.cD,B.Tb,B.RZ,"Generalized spike-wave discharges (classically ~3 Hz in absence seizures; polyspike-wave in juvenile myoclonic epilepsy).","Usually normal \u2014 most genetic generalized epilepsies are not associated with a structural lesion.",B.RC)
 B.qW=s([B.TQ,B.TS,B.TP,B.TT,B.TR,B.TU],A.ac("x<j5>"))
 B.ah=new A.DU(0,"upstream")
 B.S2=s([B.ah,B.k],A.ac("x<DU>"))
@@ -99298,32 +99298,32 @@ B.adK=new A.mg(B.Dl,B.Dk)
 B.Si=s([B.adI,B.adL,B.adJ,B.adK],A.ac("x<mg>"))
 B.Sj=s([0,0.55,1],t.n)
 B.Sn=s([35,30,20,25,30,35,30,25,25],t.n)
-B.Su=s(["click","scroll"],t.s)
+B.St=s(["click","scroll"],t.s)
 B.Fg=new A.mA()
 B.jx=new A.PO(1,"page")
 B.jy=new A.eN(B.bS,B.jx)
-B.Sv=s([B.Fg,B.jy],A.ac("x<b7>"))
-B.SJ=s([],t.QP)
+B.Su=s([B.Fg,B.jy],A.ac("x<b7>"))
+B.SI=s([],t.QP)
 B.r_=s([],A.ac("x<b_7>"))
-B.SQ=s([],t.E)
-B.SN=s([],t.fJ)
-B.SP=s([],t.ER)
+B.SP=s([],t.E)
+B.SM=s([],t.fJ)
+B.SO=s([],t.ER)
 B.afv=s([],t.ss)
-B.SE=s([],t.tc)
+B.SD=s([],t.tc)
 B.j3=s([],t.jl)
-B.SG=s([],t.wi)
-B.SF=s([],A.ac("x<aGt<@>>"))
+B.SF=s([],t.wi)
+B.SE=s([],A.ac("x<aGt<@>>"))
 B.mc=s([],t.AO)
-B.SC=s([],t.D1)
+B.SB=s([],t.D1)
 B.fT=s([],t.QF)
-B.SI=s([],t.Lx)
-B.SO=s([],t.AS)
-B.SD=s([],t.p)
-B.SB=s([],t.o_)
-B.SL=s([],t.n)
-B.SA=s([],t.t)
+B.SH=s([],t.Lx)
+B.SN=s([],t.AS)
+B.SC=s([],t.p)
+B.SA=s([],t.o_)
+B.SK=s([],t.n)
+B.Sz=s([],t.t)
 B.qZ=s([],t.ee)
-B.SM=s([],t.XS)
+B.SL=s([],t.XS)
 B.MT=new A.aV("exertional_onset","Onset during exertion")
 B.MI=new A.aV("supine_onset","Onset while lying down (awake)")
 B.MM=new A.aV("palpitations","Palpitations just before")
@@ -99335,7 +99335,7 @@ B.md=s([B.MT,B.MI,B.MM,B.MZ,B.Mi,B.N6,B.MB],t.cV)
 B.me=s([B.bj,B.co,B.eJ,B.eK,B.bw,B.cD],A.ac("x<cm>"))
 B.jl=new A.f(0,2)
 B.EP=new A.bk(0.75,B.R,B.pa,B.jl,1.5)
-B.T_=s([B.EP],t.V)
+B.SZ=s([B.EP],t.V)
 B.d0=s([B.fR,B.cB,B.aR],t.Tl)
 B.Wv=new A.a_([B.aR,"Abnormal / long QT"],t.z7)
 B.P9=new A.hw("ecg","12-lead ECG",B.d0,B.Wv)
@@ -99343,9 +99343,9 @@ B.x3=new A.bl(B.bk,[],A.ac("bl<fZ,B>"))
 B.P8=new A.hw("glucose","Blood glucose",B.d0,B.x3)
 B.P7=new A.hw("electrolytes","Electrolytes (Na, Ca, Mg)",B.d0,B.x3)
 B.m3=new A.fZ(2,"nonSpecific")
-B.RX=s([B.fR,B.cB,B.m3,B.aR],t.Tl)
+B.RY=s([B.fR,B.cB,B.m3,B.aR],t.Tl)
 B.Wd=new A.a_([B.m3,"Slowing only",B.aR,"Epileptiform"],t.z7)
-B.Pa=new A.hw("eeg","Routine / sleep-deprived EEG",B.RX,B.Wd)
+B.Pa=new A.hw("eeg","Routine / sleep-deprived EEG",B.RY,B.Wd)
 B.Wt=new A.a_([B.cB,"No ictal change",B.aR,"Ictal correlate"],t.z7)
 B.Pe=new A.hw("video_eeg","Video-EEG with a typical event",B.d0,B.Wt)
 B.Wx=new A.a_([B.aR,"Epileptogenic lesion"],t.z7)
@@ -99359,15 +99359,15 @@ B.Pb=new A.hw("lactate","Venous lactate (< 2 h)",B.d0,B.mx)
 B.mf=s([B.P9,B.P8,B.P7,B.Pa,B.Pe,B.P6,B.Pd,B.Pc,B.P5,B.Pb],A.ac("x<hw>"))
 B.fU=s([B.dA,B.cQ,B.hR,B.hS,B.kt],t.QP)
 B.QG=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
-B.Sw=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
+B.Sv=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
 B.R2=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.Tn=s([B.QG,B.Sw,B.R2],t.zg)
-B.To=s([45,95,45,20,45,90,45,45,45],t.n)
-B.Tp=s([120,120,20,45,20,15,20,120,120],t.n)
+B.Tm=s([B.QG,B.Sv,B.R2],t.zg)
+B.Tn=s([45,95,45,20,45,90,45,45,45],t.n)
+B.To=s([120,120,20,45,20,15,20,120,120],t.n)
 B.dl=new A.r9(0,"brief")
 B.n0=new A.r9(1,"typical")
 B.hj=new A.r9(2,"prolonged")
-B.Tq=s([B.dl,B.n0,B.hj],A.ac("x<r9>"))
+B.Tp=s([B.dl,B.n0,B.hj],A.ac("x<r9>"))
 B.eM=new A.hA(0,"controlModifier")
 B.eN=new A.hA(1,"shiftModifier")
 B.eO=new A.hA(2,"altModifier")
@@ -99381,9 +99381,9 @@ B.r0=s([B.eM,B.eN,B.eO,B.eP,B.mE,B.mF,B.mG,B.mH,B.xa],A.ac("x<hA>"))
 B.a4A=new A.vU("Atlas",null)
 B.a4B=new A.vU("History",null)
 B.a4z=new A.vU("Notable Figures",null)
-B.Tu=s([B.a4A,B.a4B,B.a4z],t.p)
+B.Tt=s([B.a4A,B.a4B,B.a4z],t.p)
 B.mg=s([!0,!1],t.HZ)
-B.TF=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.TE=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.Mq=new A.aV("persistent_deficit","Focal deficit that has not resolved")
 B.N1=new A.aV("thunderclap","Sudden severe headache")
 B.M7=new A.aV("fever_meningism","Fever with neck stiffness or rash")
@@ -99395,7 +99395,7 @@ B.m0=new A.fW(100)
 B.Nc=new A.fW(200)
 B.Nd=new A.fW(300)
 B.qi=new A.fW(900)
-B.TI=s([B.m0,B.Nc,B.Nd,B.w,B.al,B.bi,B.Q,B.bv,B.qi],A.ac("x<fW>"))
+B.TH=s([B.m0,B.Nc,B.Nd,B.w,B.al,B.bi,B.Q,B.bv,B.qi],A.ac("x<fW>"))
 B.TK=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
 B.a_I=new A.U(0.7078,8.3194)
 B.a_s=new A.U(0.7895,2.4523)
@@ -99441,14 +99441,14 @@ B.Vm=new A.nk(4,"spaceAround")
 B.Vn=new A.nk(5,"spaceEvenly")
 B.XX={in:0,iw:1,ji:2,jw:3,mo:4,aam:5,adp:6,aue:7,ayx:8,bgm:9,bjd:10,ccq:11,cjr:12,cka:13,cmk:14,coy:15,cqu:16,drh:17,drw:18,gav:19,gfx:20,ggn:21,gti:22,guv:23,hrr:24,ibi:25,ilw:26,jeg:27,kgc:28,kgh:29,koj:30,krm:31,ktr:32,kvs:33,kwq:34,kxe:35,kzj:36,kzt:37,lii:38,lmm:39,meg:40,mst:41,mwj:42,myt:43,nad:44,ncp:45,nnx:46,nts:47,oun:48,pcr:49,pmc:50,pmu:51,ppa:52,ppr:53,pry:54,puz:55,sca:56,skk:57,tdu:58,thc:59,thx:60,tie:61,tkk:62,tlw:63,tmp:64,tne:65,tnf:66,tsf:67,uok:68,xba:69,xia:70,xkh:71,xsj:72,ybd:73,yma:74,ymt:75,yos:76,yuu:77}
 B.cr=new A.bl(B.XX,["id","he","yi","jv","ro","aas","dz","ktz","nun","bcg","drl","rki","mom","cmr","xch","pij","quh","khk","prs","dev","vaj","gvr","nyc","duz","jal","opa","gal","oyb","tdf","kml","kwv","bmf","dtp","gdj","yam","tvd","dtp","dtp","raq","rmx","cir","mry","vaj","mry","xny","kdz","ngv","pij","vaj","adx","huw","phr","bfy","lcq","prt","pub","hle","oyb","dtp","tpo","oyb","ras","twm","weo","tyj","kak","prs","taj","ema","cax","acn","waw","suj","rki","lrr","mtm","zom","yug"],t.li)
-B.SK=s([],t.V)
+B.SJ=s([],t.V)
 B.cv=new A.z(0.2,0,0,0,B.f)
 B.EO=new A.bk(-1,B.R,B.cv,B.jl,1)
 B.cw=new A.z(0.1411764705882353,0,0,0,B.f)
 B.cH=new A.f(0,1)
 B.EF=new A.bk(0,B.R,B.cw,B.cH,1)
 B.EN=new A.bk(0,B.R,B.ck,B.cH,3)
-B.Tg=s([B.EO,B.EF,B.EN],t.V)
+B.Tf=s([B.EO,B.EF,B.EN],t.V)
 B.eS=new A.f(0,3)
 B.EM=new A.bk(-2,B.R,B.cv,B.eS,1)
 B.EY=new A.bk(0,B.R,B.cw,B.jl,2)
@@ -99457,7 +99457,7 @@ B.QU=s([B.EM,B.EY,B.EH],t.V)
 B.EG=new A.bk(-2,B.R,B.cv,B.eS,3)
 B.EJ=new A.bk(0,B.R,B.cw,B.eS,4)
 B.F7=new A.bk(0,B.R,B.ck,B.cH,8)
-B.T0=s([B.EG,B.EJ,B.F7],t.V)
+B.T_=s([B.EG,B.EJ,B.F7],t.V)
 B.EL=new A.bk(-1,B.R,B.cv,B.jl,4)
 B.EU=new A.bk(0,B.R,B.cw,B.mK,5)
 B.EQ=new A.bk(0,B.R,B.ck,B.cH,10)
@@ -99494,8 +99494,8 @@ B.EK=new A.bk(-7,B.R,B.cv,B.Yi,15)
 B.Yn=new A.f(0,24)
 B.F1=new A.bk(3,B.R,B.cw,B.Yn,38)
 B.EW=new A.bk(8,B.R,B.ck,B.xg,46)
-B.RU=s([B.EK,B.F1,B.EW],t.V)
-B.Vu=new A.a_([0,B.SK,1,B.Tg,2,B.QU,3,B.T0,4,B.PW,6,B.Rd,8,B.Qh,9,B.QB,12,B.Rt,16,B.Rr,24,B.RU],A.ac("a_<m,Y<bk>>"))
+B.RV=s([B.EK,B.F1,B.EW],t.V)
+B.Vu=new A.a_([0,B.SJ,1,B.Tf,2,B.QU,3,B.T_,4,B.PW,6,B.Rd,8,B.Qh,9,B.QB,12,B.Rt,16,B.Rr,24,B.RV],A.ac("a_<m,Y<bk>>"))
 B.cE=new A.h(4294968065)
 B.nf=new A.ad(B.cE,!1,!1,!0,!1,B.q)
 B.cp=new A.h(4294968066)
@@ -100074,38 +100074,38 @@ B.Q7=s([4294968072,null,null,8589935161],t.Z)
 B.S8=s([8589934850,8589934850,8589934851,null],t.Z)
 B.x4=new A.a_(["*",B.Qa,"+",B.Qb,"-",B.Qc,".",B.Qd,"/",B.Qe,"0",B.Qf,"1",B.Qg,"2",B.Qk,"3",B.Qm,"4",B.Qn,"5",B.Qo,"6",B.Qp,"7",B.Qq,"8",B.Qr,"9",B.Qt,"Alt",B.S5,"AltGraph",B.Q_,"ArrowDown",B.Q0,"ArrowLeft",B.Q1,"ArrowRight",B.Q2,"ArrowUp",B.Q3,"Clear",B.Q8,"Control",B.S6,"Delete",B.PZ,"End",B.Q4,"Enter",B.PY,"Home",B.Q5,"Insert",B.Q9,"Meta",B.S7,"PageDown",B.Q6,"PageUp",B.Q7,"Shift",B.S8],A.ac("a_<B,Y<m?>>"))
 B.Qs=s([B.r8,null,null,B.wP],t.L)
-B.SR=s([B.wB,null,null,B.wQ],t.L)
+B.SQ=s([B.wB,null,null,B.wQ],t.L)
 B.Ro=s([B.wC,null,null,B.wR],t.L)
 B.Sb=s([B.wD,null,null,B.dV],t.L)
 B.PN=s([B.wE,null,null,B.wS],t.L)
-B.Tl=s([B.wF,null,null,B.mr],t.L)
-B.T7=s([B.wG,null,null,B.h2],t.L)
+B.Tk=s([B.wF,null,null,B.mr],t.L)
+B.T6=s([B.wG,null,null,B.h2],t.L)
 B.QD=s([B.wH,null,null,B.dW],t.L)
-B.Tz=s([B.wI,null,null,B.h3],t.L)
-B.T5=s([B.wJ,null,null,B.dX],t.L)
+B.Tx=s([B.wI,null,null,B.h3],t.L)
+B.T4=s([B.wJ,null,null,B.dX],t.L)
 B.QA=s([B.wK,null,null,B.ms],t.L)
 B.PT=s([B.wL,null,null,B.dY],t.L)
 B.QW=s([B.wM,null,null,B.h4],t.L)
-B.SS=s([B.wN,null,null,B.dZ],t.L)
-B.SY=s([B.wO,null,null,B.h5],t.L)
+B.SR=s([B.wN,null,null,B.dZ],t.L)
+B.SX=s([B.wO,null,null,B.h5],t.L)
 B.QH=s([B.h0,B.h0,B.ja,null],t.L)
-B.Tm=s([B.j6,null,B.j6,null],t.L)
-B.RI=s([B.cE,null,null,B.dW],t.L)
-B.RJ=s([B.cp,null,null,B.dX],t.L)
-B.RK=s([B.cq,null,null,B.dY],t.L)
-B.Ts=s([B.cF,null,null,B.dZ],t.L)
-B.T2=s([B.ml,null,null,B.ms],t.L)
+B.Tl=s([B.j6,null,B.j6,null],t.L)
+B.RJ=s([B.cE,null,null,B.dW],t.L)
+B.RK=s([B.cp,null,null,B.dX],t.L)
+B.RL=s([B.cq,null,null,B.dY],t.L)
+B.Tr=s([B.cF,null,null,B.dZ],t.L)
+B.T1=s([B.ml,null,null,B.ms],t.L)
 B.QI=s([B.h_,B.h_,B.j9,null],t.L)
-B.Sq=s([B.by,null,null,B.dV],t.L)
-B.RL=s([B.dS,null,null,B.h2],t.L)
+B.Sp=s([B.by,null,null,B.dV],t.L)
+B.RM=s([B.dS,null,null,B.h2],t.L)
 B.Qy=s([B.j5,null,null,B.mq],t.L)
-B.RM=s([B.dT,null,null,B.h4],t.L)
-B.T3=s([B.fZ,null,null,B.mr],t.L)
+B.RN=s([B.dT,null,null,B.h4],t.L)
+B.T2=s([B.fZ,null,null,B.mr],t.L)
 B.QJ=s([B.h1,B.h1,B.jb,null],t.L)
-B.RN=s([B.fX,null,null,B.h3],t.L)
-B.Sz=s([B.fY,null,null,B.h5],t.L)
+B.RO=s([B.fX,null,null,B.h3],t.L)
+B.Sy=s([B.fY,null,null,B.h5],t.L)
 B.QK=s([B.dj,B.dj,B.dU,null],t.L)
-B.WI=new A.a_(["*",B.Qs,"+",B.SR,"-",B.Ro,".",B.Sb,"/",B.PN,"0",B.Tl,"1",B.T7,"2",B.QD,"3",B.Tz,"4",B.T5,"5",B.QA,"6",B.PT,"7",B.QW,"8",B.SS,"9",B.SY,"Alt",B.QH,"AltGraph",B.Tm,"ArrowDown",B.RI,"ArrowLeft",B.RJ,"ArrowRight",B.RK,"ArrowUp",B.Ts,"Clear",B.T2,"Control",B.QI,"Delete",B.Sq,"End",B.RL,"Enter",B.Qy,"Home",B.RM,"Insert",B.T3,"Meta",B.QJ,"PageDown",B.RN,"PageUp",B.Sz,"Shift",B.QK],A.ac("a_<B,Y<h?>>"))
+B.WI=new A.a_(["*",B.Qs,"+",B.SQ,"-",B.Ro,".",B.Sb,"/",B.PN,"0",B.Tk,"1",B.T6,"2",B.QD,"3",B.Tx,"4",B.T4,"5",B.QA,"6",B.PT,"7",B.QW,"8",B.SR,"9",B.SX,"Alt",B.QH,"AltGraph",B.Tl,"ArrowDown",B.RJ,"ArrowLeft",B.RK,"ArrowRight",B.RL,"ArrowUp",B.Tr,"Clear",B.T1,"Control",B.QI,"Delete",B.Sp,"End",B.RM,"Enter",B.Qy,"Home",B.RN,"Insert",B.T2,"Meta",B.QJ,"PageDown",B.RO,"PageUp",B.Sy,"Shift",B.QK],A.ac("a_<B,Y<h?>>"))
 B.XY={deja_vu:0,jamais_vu:1,fear:2,epigastric_rising:3,olfactory:4,gustatory:5,laryngeal_constriction:6,visual:7,auditory:8,somatosensory:9,vertigo:10,autonomic:11,speech_arrest:12,behavioral_arrest:13,automatisms:14,lip_smacking:15,hand_automatisms:16,head_deviation:17,eye_deviation:18,hypermotor_activity:19,figure_of_four:20,fencing_posture:21,bicycling_movements:22,ictal_speech_preserved:23,ictal_vomiting:24,myoclonic_jerks:25,atonic_drop:26}
 B.wZ=new A.a_([B.bj,2],t.g)
 B.h7=new A.a_([B.bj,1.8],t.g)
@@ -100194,8 +100194,8 @@ B.Sg=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.Qv=s(["Noto Sans JP"],t.s)
 B.PV=s(["Noto Sans KR"],t.s)
 B.qV=s(["Noto Sans SC"],t.s)
-B.TG=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.ji=new A.bl(B.Y_,[B.m9,B.m9,B.m9,B.Sg,B.Qv,B.PV,B.qV,B.qV,B.TG],t.VJ)
+B.TF=s(["Noto Sans SC","Noto Sans TC"],t.s)
+B.ji=new A.bl(B.Y_,[B.m9,B.m9,B.m9,B.Sg,B.Qv,B.PV,B.qV,B.qV,B.TF],t.VJ)
 B.Y4={prolonged_standing:0,presyncope_lightheaded:1,presyncope_sweating:2,situational_trigger:3,emotional_trigger:4,from_sleep:5,deja_vu:6,jamais_vu:7,fear:8,epigastric_rising:9,olfactory:10,gustatory:11,laryngeal_constriction:12,visual:13,auditory:14,somatosensory:15,vertigo:16,autonomic:17,speech_arrest:18,behavioral_arrest:19,automatisms:20,lip_smacking:21,hand_automatisms:22,head_deviation:23,eye_deviation:24,forced_eye_closure:25,fluctuating_course:26,asynchronous_limb_movements:27,side_to_side_head_shaking:28,pelvic_thrusting:29,opisthotonus:30,ictal_weeping:31,tonic_phase:32,clonic_phase:33,myoclonic_jerks:34,atonic_drop:35,pallor:36,cyanosis:37,urinary_incontinence:38,hypermotor_activity:39,bicycling_movements:40,figure_of_four:41,fencing_posture:42,gelastic_laughter:43,dacrystic_crying:44,ictal_speech_preserved:45,ictal_vomiting:46,catamenial_relation:47,confusion:48,stertorous_breathing:49,todd_paralysis:50,aphasia:51,sleepiness:52,immediate_recovery:53,ictal_recall:54,memory_loss:55}
 B.Vs=new A.a_([B.au,1.4,B.t,-0.3],t.K)
 B.KL=new A.ak(B.Vs,"Prolonged standing or sitting, heat or crowds are classic orthostatic/vasovagal triggers (Calgary item \u22122).",B.aG,"sheldon2002","presyncope")
@@ -100612,18 +100612,18 @@ B.ZX=new A.o(786990)
 B.ZY=new A.o(787065)
 B.Xe=new A.a_([16,B.xq,17,B.xr,18,B.hd,19,B.xs,20,B.xt,21,B.xu,22,B.xv,23,B.xw,24,B.xx,65666,B.Ai,65667,B.Aj,65717,B.Ak,392961,B.xy,392962,B.xz,392963,B.xA,392964,B.xB,392965,B.xC,392966,B.xD,392967,B.xE,392968,B.xF,392969,B.xG,392970,B.xH,392971,B.xI,392972,B.xJ,392973,B.xK,392974,B.xL,392975,B.xM,392976,B.xN,392977,B.xO,392978,B.xP,392979,B.xQ,392980,B.xR,392981,B.xS,392982,B.xT,392983,B.xU,392984,B.xV,392985,B.xW,392986,B.xX,392987,B.xY,392988,B.xZ,392989,B.y_,392990,B.y0,392991,B.y1,458752,B.Zm,458753,B.Zn,458754,B.Zo,458755,B.Zp,458756,B.y2,458757,B.y3,458758,B.y4,458759,B.y5,458760,B.y6,458761,B.y7,458762,B.y8,458763,B.y9,458764,B.ya,458765,B.yb,458766,B.yc,458767,B.yd,458768,B.ye,458769,B.yf,458770,B.yg,458771,B.yh,458772,B.yi,458773,B.yj,458774,B.yk,458775,B.yl,458776,B.ym,458777,B.yn,458778,B.yo,458779,B.yp,458780,B.yq,458781,B.yr,458782,B.ys,458783,B.yt,458784,B.yu,458785,B.yv,458786,B.yw,458787,B.yx,458788,B.yy,458789,B.yz,458790,B.yA,458791,B.yB,458792,B.yC,458793,B.mQ,458794,B.yD,458795,B.yE,458796,B.yF,458797,B.yG,458798,B.yH,458799,B.yI,458800,B.yJ,458801,B.yK,458803,B.yL,458804,B.yM,458805,B.yN,458806,B.yO,458807,B.yP,458808,B.yQ,458809,B.e_,458810,B.yR,458811,B.yS,458812,B.yT,458813,B.yU,458814,B.yV,458815,B.yW,458816,B.yX,458817,B.yY,458818,B.yZ,458819,B.z_,458820,B.z0,458821,B.z1,458822,B.z2,458823,B.jn,458824,B.z3,458825,B.z4,458826,B.z5,458827,B.z6,458828,B.z7,458829,B.z8,458830,B.z9,458831,B.za,458832,B.zb,458833,B.zc,458834,B.zd,458835,B.jo,458836,B.ze,458837,B.zf,458838,B.zg,458839,B.zh,458840,B.zi,458841,B.zj,458842,B.zk,458843,B.zl,458844,B.zm,458845,B.zn,458846,B.zo,458847,B.zp,458848,B.zq,458849,B.zr,458850,B.zs,458851,B.zt,458852,B.zu,458853,B.zv,458854,B.zw,458855,B.zx,458856,B.zy,458857,B.zz,458858,B.zA,458859,B.zB,458860,B.zC,458861,B.zD,458862,B.zE,458863,B.zF,458864,B.zG,458865,B.zH,458866,B.zI,458867,B.zJ,458868,B.zK,458869,B.zL,458871,B.zM,458873,B.zN,458874,B.zO,458875,B.zP,458876,B.zQ,458877,B.zR,458878,B.zS,458879,B.zT,458880,B.zU,458881,B.zV,458885,B.zW,458887,B.zX,458888,B.zY,458889,B.zZ,458890,B.A_,458891,B.A0,458896,B.A1,458897,B.A2,458898,B.A3,458899,B.A4,458900,B.A5,458907,B.A6,458915,B.A7,458934,B.A8,458935,B.A9,458939,B.Aa,458960,B.Ab,458961,B.Ac,458962,B.Ad,458963,B.Ae,458964,B.Af,458967,B.Zq,458968,B.Ag,458969,B.Ah,458976,B.eT,458977,B.eU,458978,B.eV,458979,B.eW,458980,B.he,458981,B.hf,458982,B.eX,458983,B.hg,786528,B.Zr,786529,B.Zs,786543,B.Al,786544,B.Am,786546,B.Zt,786547,B.Zu,786548,B.Zv,786549,B.Zw,786553,B.Zx,786554,B.Zy,786563,B.Zz,786572,B.ZA,786573,B.ZB,786580,B.ZC,786588,B.ZD,786589,B.ZE,786608,B.An,786609,B.Ao,786610,B.Ap,786611,B.Aq,786612,B.Ar,786613,B.As,786614,B.At,786615,B.Au,786616,B.Av,786637,B.Aw,786639,B.ZF,786661,B.ZG,786819,B.Ax,786820,B.ZH,786822,B.ZI,786826,B.Ay,786829,B.ZJ,786830,B.ZK,786834,B.Az,786836,B.AA,786838,B.ZL,786844,B.ZM,786846,B.ZN,786847,B.AB,786850,B.AC,786855,B.ZO,786859,B.ZP,786862,B.ZQ,786865,B.AD,786871,B.ZR,786891,B.AE,786945,B.ZS,786947,B.ZT,786951,B.ZU,786952,B.ZV,786977,B.AF,786979,B.AG,786980,B.AH,786981,B.AI,786982,B.AJ,786983,B.AK,786986,B.AL,786989,B.ZW,786990,B.ZX,786994,B.AM,787065,B.ZY,787081,B.AN,787083,B.AO,787084,B.AP,787101,B.AQ,787103,B.AR],A.ac("a_<m,o>"))
 B.Yf={persistent_deficit:0,thunderclap:1,fever_meningism:2,head_injury:3,pregnancy:4,not_back_to_baseline:5}
-B.Sx=s(["Urgent CT and CT angiography","Do not call it Todd\u2019s paresis until stroke and haemorrhage are excluded"],t.s)
-B.a_u=new A.U("Todd\u2019s paresis fades within hours; a deficit that persists can be a stroke or haemorrhage that presented with a seizure.",B.Sx)
+B.Sw=s(["Urgent CT and CT angiography","Do not call it Todd\u2019s paresis until stroke and haemorrhage are excluded"],t.s)
+B.a_u=new A.U("Todd\u2019s paresis fades within hours; a deficit that persists can be a stroke or haemorrhage that presented with a seizure.",B.Sw)
 B.Rs=s(["Urgent CT","Then CTA/CTV, or LP if CT is normal, as indicated"],t.s)
 B.a_X=new A.U("A sudden severe headache with the event suggests subarachnoid haemorrhage, RCVS or cerebral venous thrombosis.",B.Rs)
-B.T9=s(["Blood cultures","Empirical antimicrobials and aciclovir without delay","LP when safe"],t.s)
-B.a_j=new A.U("Seizure with fever and neck stiffness or rash may be meningitis or encephalitis; delay worsens outcome.",B.T9)
+B.T8=s(["Blood cultures","Empirical antimicrobials and aciclovir without delay","LP when safe"],t.s)
+B.a_j=new A.U("Seizure with fever and neck stiffness or rash may be meningitis or encephalitis; delay worsens outcome.",B.T8)
 B.Rk=s(["CT head","Check and reverse anticoagulation if bleeding is found"],t.s)
 B.a_t=new A.U("Intracranial bleeding can cause the seizure or follow the fall; anticoagulation raises the risk.",B.Rk)
-B.Tx=s(["Blood pressure and urine protein","Magnesium sulfate if eclampsia is likely","Consider CT/MR venography"],t.s)
-B.a_v=new A.U("A seizure in late pregnancy or within 6 weeks postpartum is eclampsia until proven otherwise; venous thrombosis risk is also raised.",B.Tx)
-B.Ta=s(["Urgent EEG for non-convulsive status epilepticus","Look for stroke, toxins and metabolic encephalopathy"],t.s)
-B.a0_=new A.U("Failure to recover within about 30 minutes suggests ongoing non-convulsive seizures or another cause.",B.Ta)
+B.Tv=s(["Blood pressure and urine protein","Magnesium sulfate if eclampsia is likely","Consider CT/MR venography"],t.s)
+B.a_v=new A.U("A seizure in late pregnancy or within 6 weeks postpartum is eclampsia until proven otherwise; venous thrombosis risk is also raised.",B.Tv)
+B.T9=s(["Urgent EEG for non-convulsive status epilepticus","Look for stroke, toxins and metabolic encephalopathy"],t.s)
+B.a0_=new A.U("Failure to recover within about 30 minutes suggests ongoing non-convulsive seizures or another cause.",B.T9)
 B.Xf=new A.bl(B.Yf,[B.a_u,B.a_X,B.a_j,B.a_t,B.a_v,B.a0_],A.ac("bl<B,+(B,Y<B>)>"))
 B.Xg=new A.B9(null,null,null,null,null,null,null,null)
 B.Hz=new A.z(1,0.39215686274509803,0.7098039215686275,0.9647058823529412,B.f)
@@ -100738,8 +100738,8 @@ B.a5c=new A.bY("Compass",null,null,B.N,null,null,null,null,null,null,B.a6r)
 B.Rq=s([B.a53,B.a5c],t.VO)
 B.a5a=new A.bY(null,B.Rq,null,B.N,null,null,null,null,null,null,null)
 B.aaJ=new A.aL(null,B.a5a,null,null,null,null,null,null,null,null)
-B.Ty=s([B.DR,B.e6,B.aaJ],t.p)
-B.a0t=new A.nI(B.aD,B.l,B.n,B.E,null,B.bq,null,0,B.Ty,null)
+B.Tw=s([B.DR,B.e6,B.aaJ],t.p)
+B.a0t=new A.nI(B.aD,B.l,B.n,B.E,null,B.bq,null,0,B.Tw,null)
 B.Zc=new A.aR(B.Kf,B.a0t,null)
 B.JU=new A.a7(0,2,0,0)
 B.NO=new A.bR(62845,"MaterialIcons",!0)
@@ -100822,10 +100822,10 @@ B.a02=new A.U(B.jR,B.jQ)
 B.a07=new A.n(60,262,350,288)
 B.a08=new A.n(-1/0,-1/0,1/0,1/0)
 B.f0=new A.n(-1e9,-1e9,1e9,1e9)
-B.SW=s(["Correct glucose","Reassess before interpreting the event"],t.s)
-B.a09=new A.lK("Abnormal glucose","Hypo- or hyperglycaemia can cause both seizures and transient loss of consciousness.",B.SW,!1)
-B.TB=s(["Look for long or short QT, Brugada pattern, pre-excitation, high-grade AV block or ischaemia","Cardiology review and monitoring"],t.s)
-B.a0a=new A.lK("Abnormal ECG","An ECG consistent with arrhythmic syncope is a major high-risk feature.",B.TB,!0)
+B.SV=s(["Correct glucose","Reassess before interpreting the event"],t.s)
+B.a09=new A.lK("Abnormal glucose","Hypo- or hyperglycaemia can cause both seizures and transient loss of consciousness.",B.SV,!1)
+B.Tz=s(["Look for long or short QT, Brugada pattern, pre-excitation, high-grade AV block or ischaemia","Cardiology review and monitoring"],t.s)
+B.a0a=new A.lK("Abnormal ECG","An ECG consistent with arrhythmic syncope is a major high-risk feature.",B.Tz,!0)
 B.a0b=new A.Cb(0,0,0,0)
 B.B3=new A.vo(0,"start")
 B.mV=new A.vo(1,"stable")
@@ -101039,9 +101039,9 @@ B.aw=new A.cb(4,"selected")
 B.BQ=new A.eG([B.aw],t.El)
 B.I1=new A.z(0.23529411764705882,0,0,0,B.f)
 B.F8=new A.bk(0.5,B.R,B.I1,B.mK,10)
-B.Sr=s([B.F8],t.V)
+B.Sq=s([B.F8],t.V)
 B.a0n=new A.ke(B.kw,B.u)
-B.a2G=new A.hH(null,null,null,B.Sr,B.a0n)
+B.a2G=new A.hH(null,null,null,B.Sq,B.a0n)
 B.dp=new A.lS(0,"left")
 B.e5=new A.lS(1,"right")
 B.a2H=new A.ad(B.fZ,!1,!0,!1,!1,B.q)
@@ -101620,13 +101620,13 @@ B.aaO=new A.aL("Clinical pearls",null,null,null,null,null,null,null,null,null)
 B.aaP=new A.aL("Search",null,null,null,null,null,null,null,null,null)
 B.a5k=new A.bY("Method: ",null,null,B.N,null,null,null,null,null,null,B.nC)
 B.a5d=new A.bY("a naive-Bayes model whose weights come from published studies (eye closure, tongue biting, stertorous breathing, prolactin and others), plus the validated Calgary Syncope\u2013Seizure Score, cardiac red flags and lateralizing signs. Every weight shows its source and evidence grade.",null,null,B.N,null,null,null,null,null,null,null)
-B.St=s([B.a5k,B.a5d],t.VO)
-B.a5f=new A.bY(null,B.St,null,B.N,null,null,null,null,null,null,B.nD)
+B.Ss=s([B.a5k,B.a5d],t.VO)
+B.a5f=new A.bY(null,B.Ss,null,B.N,null,null,null,null,null,null,B.nD)
 B.aaQ=new A.aL(null,B.a5f,null,null,null,null,null,null,null,null)
 B.a5g=new A.bY("Not yet validated on patients. ",null,null,B.N,null,null,null,null,null,null,B.nC)
 B.a56=new A.bY("Decision support only; it does not replace clinical judgement or video-EEG.",null,null,B.N,null,null,null,null,null,null,null)
-B.RR=s([B.a5g,B.a56],t.VO)
-B.a5h=new A.bY(null,B.RR,null,B.N,null,null,null,null,null,null,B.nD)
+B.RS=s([B.a5g,B.a56],t.VO)
+B.a5h=new A.bY(null,B.RS,null,B.N,null,null,null,null,null,null,B.nD)
 B.aaR=new A.aL(null,B.a5h,null,null,null,null,null,null,null,null)
 B.D0=new A.j(!0,B.a5,null,null,null,null,12,B.Q,null,2,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.aaS=new A.aL("MODULES",null,B.D0,null,null,null,null,null,null,null)
