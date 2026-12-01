@@ -203,7 +203,7 @@ class AboutScreen extends StatelessWidget {
                           version: '2.1.0',
                           date: '1 December 2026',
                           changes: [
-                            "Scoring (LITFL second review): a finding entered in two places, such as Todd's paresis or head version, now counts once.",
+                            "Scoring: a finding entered in two places, such as Todd's paresis or head version, now counts once.",
                             'A video-EEG with no ictal change no longer reads as proof of PNES in sleep-related hypermotor or focal aware presentations, where scalp EEG is often normal; the result flags the conflict.',
                             'Tonic–clonic movements alone now give "onset unknown" instead of generalized onset.',
                             'Findings now count only in the setting their evidence comes from: recall and quick recovery no longer push focal aware, absence or frontal seizures toward PNES or syncope; brief duration no longer favours syncope when the semiology is focal or myoclonic.',
@@ -215,7 +215,7 @@ class AboutScreen extends StatelessWidget {
                           version: '2.0.2',
                           date: '17 November 2026',
                           changes: [
-                            'Result screen (LITFL editor review): red flags now read as separate items, each with why it matters and what to do next.',
+                            'Result screen: red flags now read as separate items, each with why it matters and what to do next.',
                             'Higher contrast on the result screen, and a still background behind it: no moving EEG lines behind the result.',
                           ],
                         ),

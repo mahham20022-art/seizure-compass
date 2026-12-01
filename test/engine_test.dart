@@ -71,7 +71,7 @@ void main() {
     expect(r.probabilities[EventCategory.syncope]!, greaterThan(r.probabilities[EventCategory.pnes]!));
   });
 
-  // ---- LITFL review, Dec 2026: alignment between input, maths and guidance ----
+  // ---- Dec 2026: alignment between input, maths and guidance ----
 
   test("Todd's paresis entered twice counts once", () {
     final both = AssessmentInput()

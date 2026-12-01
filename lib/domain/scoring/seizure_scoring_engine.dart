@@ -39,7 +39,7 @@ class SeizureScoringEngine {
 
   /// Lateralizing signs that are the same clinical finding as a checklist
   /// item. The sign implies the finding, and the finding is counted once
-  /// (its own weight), never twice (LITFL review, Dec 2026).
+  /// (its own weight), never twice.
   static const Map<String, String> signFinding = {
     'todd_side': 'todd_paralysis',
     'figure4_extended': 'figure_of_four',
@@ -77,7 +77,7 @@ class SeizureScoringEngine {
   // Some findings mean different things in different presentations. Each
   // weight in evidence_weights.dart states the context it was derived in;
   // these rules apply it only there, and every adjusted weight carries its
-  // own rationale so the result screen shows why (LITFL review, Dec 2026).
+  // own rationale so the result screen shows why.
 
   static const _convulsiveKeys = {'tonic_phase', 'clonic_phase', 'cyanosis', 'stertorous_breathing'};
   static const _bilateralMotorKeys = {
