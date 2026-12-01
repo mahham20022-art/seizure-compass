@@ -250,7 +250,7 @@ const List<SeizureLibraryEntry> seizureLibrary = [
       'Situational triggers: prolonged standing, pain, venipuncture, micturition/defecation',
     ],
     eeg: 'Generalized slowing then flattening during hypoperfusion, normalizing rapidly afterward — no epileptiform correlate.',
-    pearl: 'Convulsive syncope is the single most common seizure mimic misdiagnosed as epilepsy in adults.',
+    pearl: 'Convulsive syncope is one of the commonest reasons adults are wrongly diagnosed with epilepsy.',
   ),
 
   // Rare / genetic epilepsy syndromes.
@@ -339,17 +339,17 @@ const List<SeizureLibraryEntry> seizureLibrary = [
     isRare: true,
   ),
   SeizureLibraryEntry(
-    name: 'Sleep-related hypermotor epilepsy (SHE; formerly ADNFLE)',
+    name: 'Sleep-related hypermotor epilepsy (SHE; formerly nocturnal frontal lobe epilepsy)',
     category: 'Rare / genetic syndrome',
     summary: 'Renamed sleep-related hypermotor epilepsy in 2016. The familial form is linked to nicotinic receptor genes (CHRNA4, CHRNB2), though most cases are sporadic. It causes brief, clustered hypermotor seizures during sleep, frequently misdiagnosed as a parasomnia.',
     keyFeatures: [
-      'Clusters of brief (seconds to a minute), stereotyped hypermotor/hyperkinetic seizures during sleep',
-      'Onset usually in childhood, often with a family history',
+      'Clusters of brief (usually under 2 minutes), stereotyped hypermotor/hyperkinetic seizures during sleep',
+      'Onset usually in childhood or adolescence; a family history in a minority',
       'Frequently confused with NREM parasomnias (sleepwalking, night terrors)',
       'Preserved awareness is common, distinguishing it from typical parasomnias',
     ],
     eeg: 'Scalp EEG is frequently normal or non-localizing given the frontal, often mesial, seizure onset.',
-    pearl: 'A strong family history of stereotyped nocturnal events favors ADNFLE over an isolated parasomnia.',
+    pearl: 'Stereotyped events that cluster within a night, at any time of night, favor SHE over an NREM parasomnia; a family history points to the familial form (formerly ADNFLE). A negative scalp video-EEG does not exclude it.',
     isRare: true,
   ),
   SeizureLibraryEntry(

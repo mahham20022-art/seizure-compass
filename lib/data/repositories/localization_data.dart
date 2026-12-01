@@ -21,7 +21,7 @@ const List<LocalizationRegionInfo> localizationRegions = [
     eeg: 'Anterior/mid-temporal interictal spikes or sharp waves; ictal rhythmic theta over the temporal region.',
     mri: 'Mesial temporal sclerosis (hippocampal atrophy/T2-FLAIR signal change), low-grade tumor (DNET, ganglioglioma), or focal cortical dysplasia.',
     differentials: [
-      'Frontal lobe seizure (briefer, more often nocturnal, rapid secondary generalization)',
+      'Frontal lobe seizure (briefer, more often nocturnal, rapid evolution to bilateral tonic-clonic)',
       'Psychogenic non-epileptic seizure',
       'Transient global amnesia',
       'Panic attack',
@@ -75,7 +75,7 @@ const List<LocalizationRegionInfo> localizationRegions = [
     ],
     semiology: [
       'Eye deviation and/or nystagmus',
-      'Forced eyelid closure or blinking',
+      'Repetitive eyelid blinking or fluttering',
       'May spread to temporal or frontal cortex with secondary semiology',
     ],
     eeg: 'Occipital spikes; photoparoxysmal response may be seen.',

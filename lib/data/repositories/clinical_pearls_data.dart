@@ -6,7 +6,7 @@ const List<ClinicalPearl> clinicalPearls = [
   ClinicalPearl(
     category: 'Epilepsy vs PNES',
     title: 'Lateral tongue bite',
-    text: 'Strongly favors a generalized tonic-clonic epileptic seizure over PNES.',
+    text: 'Strongly favors a bilateral tonic-clonic epileptic seizure (generalized or focal to bilateral) over PNES and syncope.',
     level: EvidenceLevel.classic,
   ),
   ClinicalPearl(
@@ -24,19 +24,19 @@ const List<ClinicalPearl> clinicalPearls = [
   ClinicalPearl(
     category: 'Epilepsy vs PNES',
     title: 'Asynchronous limb movements',
-    text: 'Out-of-phase limb thrashing favors PNES; epileptic clonic activity is typically synchronous and rhythmic.',
+    text: 'Out-of-phase limb thrashing favors PNES; epileptic clonic activity is typically synchronous and rhythmic. Frontal hypermotor seizures, especially from sleep, are the main exception.',
     level: EvidenceLevel.supportive,
   ),
   ClinicalPearl(
     category: 'Epilepsy vs PNES',
     title: 'Immediate full recovery',
-    text: 'Recovery without postictal confusion argues against a generalized epileptic seizure.',
+    text: 'Recovery without postictal confusion argues against a bilateral tonic-clonic seizure. Absence, focal aware and many frontal seizures recover at once.',
     level: EvidenceLevel.supportive,
   ),
   ClinicalPearl(
     category: 'Epilepsy vs PNES',
     title: 'Post-ictal prolactin',
-    text: 'A rise in serum prolactin drawn 10-20 minutes after the event supports a generalized tonic-clonic or focal impaired awareness seizure over PNES; a normal level does not exclude an epileptic seizure (AAN 2005).',
+    text: 'A rise in serum prolactin drawn 10-20 minutes after the event supports a generalized tonic-clonic or focal impaired awareness seizure over PNES, but it also rises after syncope; a normal level does not exclude an epileptic seizure (AAN 2005).',
     level: EvidenceLevel.supportive,
   ),
   ClinicalPearl(
@@ -48,7 +48,7 @@ const List<ClinicalPearl> clinicalPearls = [
   ClinicalPearl(
     category: 'Epilepsy vs PNES',
     title: 'Prolonged event duration',
-    text: 'Events lasting many minutes with preserved oxygenation are more typical of PNES; most epileptic seizures self-terminate within 1-2 minutes.',
+    text: 'Events lasting many minutes with preserved oxygenation are more typical of PNES; most epileptic seizures self-terminate within 1-2 minutes. Anyone still convulsing at 5 minutes is treated as status epilepticus whatever the suspected cause.',
     level: EvidenceLevel.supportive,
   ),
 
@@ -126,7 +126,7 @@ const List<ClinicalPearl> clinicalPearls = [
   ClinicalPearl(
     category: 'Mimics',
     title: 'Convulsive syncope',
-    text: 'The single most commonly misdiagnosed seizure mimic in adults — look for a presyncopal prodrome and rapid full recovery.',
+    text: 'A common seizure mimic in adults, often misdiagnosed as epilepsy — look for a presyncopal prodrome and rapid full recovery.',
     level: EvidenceLevel.classic,
   ),
   ClinicalPearl(
@@ -158,13 +158,13 @@ const List<ClinicalPearl> clinicalPearls = [
   ClinicalPearl(
     category: 'Investigations',
     title: 'Video-EEG monitoring',
-    text: 'Capturing a typical habitual event remains the diagnostic gold standard when the differential is unclear.',
+    text: 'Capturing a typical habitual event remains the diagnostic gold standard when the differential is unclear. A capture without ictal change does not exclude frontal or focal aware seizures, which can be invisible on scalp EEG.',
     level: EvidenceLevel.expert,
   ),
   ClinicalPearl(
     category: 'Investigations',
     title: 'CK & lactate rise',
-    text: 'Elevated CK and a transient venous lactate rise support a recent convulsive epileptic seizure.',
+    text: 'Elevated CK and a transient venous lactate rise support a recent bilateral convulsive seizure; neither is sensitive enough to exclude one.',
     level: EvidenceLevel.supportive,
   ),
 ];

@@ -105,12 +105,18 @@ class SeizureScoringEngine {
       f.any(_focalKeys.contains) ||
       isSheContext(f);
 
+  /// Jerks with preserved awareness or after sleep loss and no presyncope:
+  /// epileptic myoclonus, which is brief and recovers at once by nature.
+  static bool isEpilepticMyoclonus(AssessmentInput input, Set<String> f) =>
+      f.contains('myoclonic_jerks') &&
+      !f.any(_presyncopeKeys.contains) &&
+      (f.contains('ictal_recall') || input.sleepDeprivation == true);
+
   static EvidenceWeight adjust(String key, EvidenceWeight w, AssessmentInput input, Set<String> f) {
     final convulsive = f.any(_convulsiveKeys.contains);
     final bilateralMotor = f.any(_bilateralMotorKeys.contains);
     final she = isSheContext(f);
-    final focal = hasFocalClue(input, f);
-    final presyncope = f.any(_presyncopeKeys.contains);
+    final focal = hasFocalClue(input, f) || isEpilepticMyoclonus(input, f);
     EvidenceWeight to(Map<EventCategory, double> m, String why) =>
         EvidenceWeight(m, why, grade: w.grade, source: w.source, group: w.group);
     const e = EventCategory.epileptic, p = EventCategory.pnes, s = EventCategory.syncope;
@@ -129,7 +135,7 @@ class SeizureScoringEngine {
               : to({s: 0.5, p: 0.3}, 'Quick recovery without a convulsion slightly favours syncope or PNES.');
         }
       case 'myoclonic_jerks':
-        if (!presyncope && (f.contains('ictal_recall') || input.sleepDeprivation == true)) {
+        if (isEpilepticMyoclonus(input, f)) {
           return to({e: 1.2}, 'Jerks with preserved awareness or after sleep loss, without a presyncopal prodrome, '
               'are epileptic myoclonus (for example juvenile myoclonic epilepsy). Syncopal jerks come with loss of '
               'consciousness after a prodrome.');
@@ -157,10 +163,10 @@ class SeizureScoringEngine {
   static EvidenceWeight adjustDuration(SeizureDuration d, EvidenceWeight w, AssessmentInput input, Set<String> f) {
     const e = EventCategory.epileptic, p = EventCategory.pnes, o = EventCategory.otherMimic;
     final bilateralMotor = f.any(_bilateralMotorKeys.contains);
-    if (d == SeizureDuration.brief && hasFocalClue(input, f)) {
+    if (d == SeizureDuration.brief && (hasFocalClue(input, f) || isEpilepticMyoclonus(input, f))) {
       return EvidenceWeight({e: 0.3},
-          'Under 30 seconds is typical of absence, focal aware and frontal seizures as well as syncope; with focal '
-          'features it does not favour syncope.',
+          'Under 30 seconds is typical of absence, myoclonic, focal aware and frontal seizures as well as syncope; '
+          'with those features it does not favour syncope.',
           grade: w.grade, source: w.source);
     }
     if (d == SeizureDuration.prolonged && !bilateralMotor) {
@@ -330,10 +336,11 @@ class SeizureScoringEngine {
     add(i.tongueBite != TongueBiteLocation.none, 'Tongue cut after the spell', 2);
     add(i.has('deja_vu') || i.has('jamais_vu'), 'Déjà vu or jamais vu before', 1);
     add(i.has('emotional_trigger'), 'Emotional stress with the loss of consciousness', 1);
-    add(i.has('head_deviation'), 'Head turning during the spell', 2);
+    add(i.has('head_deviation') || i.lateralSigns.containsKey('forced_version'), 'Head turning during the spell', 2);
     add(
       const ['behavioral_arrest', 'tonic_phase', 'clonic_phase', 'myoclonic_jerks', 'memory_loss', 'fencing_posture',
-        'figure_of_four', 'automatisms', 'hypermotor_activity'].any(i.has),
+        'figure_of_four', 'automatisms', 'hypermotor_activity'].any(i.has) ||
+          i.lateralSigns.containsKey('figure4_extended') || i.lateralSigns.containsKey('unilateral_clonic'),
       'Unresponsive, unusual posturing, jerking limbs or no memory',
       1,
     );
