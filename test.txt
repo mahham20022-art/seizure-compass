@@ -1,0 +1,28 @@
+
+::group::✅ Passing tests
+✅ probabilities sum to 1 and equal the prior with no findings
+✅ convulsive seizure example favours epileptic, left hemisphere
+✅ PNES example favours PNES despite an epilepsy label
+✅ convulsive syncope example favours syncope; Calgary negative
+✅ cardiac red flags surface regardless of the differential
+✅ urinary incontinence alone does not move the estimate
+✅ ictal weeping favours PNES
+✅ correlated automatisms are damped
+✅ a raised prolactin also nudges syncope (AAN 2005)
+✅ Todd's paresis entered twice counts once
+✅ head turning and forced version count once
+✅ sleep-related hypermotor with negative video-EEG is not called PNES
+✅ negative video-EEG still supports PNES when nothing explains a scalp-negative seizure
+✅ tonic-clonic movements alone leave onset unknown
+✅ tonic-clonic with an aura localizes to the aura, not generalized
+✅ frontal hypermotor seizure from sleep is not read as PNES
+✅ focal aware seizure: recall and quick recovery do not turn it into PNES or syncope
+✅ ictal recall after bilateral convulsive movements still favours PNES
+✅ absence pattern localizes generalized, not temporal or syncope
+✅ myoclonic jerks with preserved awareness after sleep loss are not syncope
+✅ prolonged non-convulsive visual and sensory aura is not called PNES
+✅ probable syncope names no lobe
+✅ prolonged convulsion carries the status epilepticus warning
+::endgroup::
+
+🎉 23 tests passed.
