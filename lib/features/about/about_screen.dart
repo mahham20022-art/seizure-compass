@@ -166,6 +166,7 @@ class AboutScreen extends StatelessWidget {
                         _LinkRow(label: 'ORCID', text: '0009-0001-5506-2757', url: 'https://orcid.org/0009-0001-5506-2757'),
                         _LinkRow(label: 'Website', text: 'thetract.org', url: 'https://thetract.org/'),
                         _LinkRow(label: 'LinkedIn', text: 'linkedin.com/in/dr-mohamed-najm-aldeen', url: 'https://www.linkedin.com/in/dr-mohamed-najm-aldeen-aa6452135'),
+                        _LinkRow(label: 'X', text: '@moh_najmSD', url: 'https://x.com/moh_najmSD'),
                         _LinkRow(label: 'GitHub', text: 'github.com/mahham20022-art', url: 'https://github.com/mahham20022-art/seizure-compass'),
                         _LinkRow(label: 'Also', text: 'Najm ICUCalc', url: 'https://icucalc.thetract.org/', last: true),
                       ],
